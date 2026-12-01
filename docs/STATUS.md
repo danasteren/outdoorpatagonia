@@ -2,7 +2,7 @@
 
 > Lo actualiza Code al final de cada tarea (ver Workflow en `CLAUDE.md`). Se escribe corto: el detalle de lo que ve el lector está en `src/data/novedades.ts`, el de los cambios en `git log` y los porqués en `docs/DECISIONS.md`.
 
-_Última actualización: 2026-11-26_
+_Última actualización: 2026-11-30_
 
 ## Hecho (a grandes rasgos)
 
@@ -50,6 +50,8 @@ _Última actualización: 2026-11-26_
 
 - 2026-11-25: artículo de seguridad "¿Es seguro viajar a la Patagonia?" (decisión 2026-11-25). Reescrito en su URL (ES y EN) con fuentes oficiales fechadas, cobertura médica para viajeros, teléfonos y `TravelFunnel` (Bariloche, El Calafate); hreflang, FAQPage y 3 anuncios verificados en local, build OK. Ya cargado en la base (portada intacta). **Pendiente de la usuaria:** tras el deploy, pedir reindexación de la URL EN en Search Console (el SQL de títulos ya se corrió). Revisar los avisos de viaje y la reglamentación del seguro cada tanto; medir CTR a ~28 días.
 - 2026-11-26: el formulario de contacto descarta el outreach de catálogos turísticos (touristfare.com): dominio en `SPAM_EMAIL_DOMAINS` y grupo `OUTREACH_PHRASES` (2 o más coincidencias) en `looksLikeSpam()`; el script de listado repite ambos. Probado: el mensaje de ejemplo da true; una consulta de operador y una de turista en inglés (con una sola frase suelta) dan false. Build OK.
+
+- 2026-11-30: fichas de gastronomía con cuerpo largo (campo `secciones`, decisión 2026-11-30). Cargadas kuchen, mermelada y escabeche. Probado en build de producción: 200, un h1, H2/H3 nuevos, mismos anuncios, JSON-LD y hreflang; sin overflow horizontal a 375 px. **Falta:** morillas, hongo de pino, llao-llao y cordero (los de más impresiones) siguen sin cuerpo largo; la receta del escabeche sigue sin verificar contra fuente oficial.
 
 ## En curso
 

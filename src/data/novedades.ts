@@ -22,6 +22,10 @@ export const novedades: VersionNovedades[] = [
     cambios: [
       {
         tipo: "mejora",
+        texto: "Fichas de gastronomía más completas — kuchen, mermelada de rosa mosqueta y hongos de pino en escabeche suman historia, variantes, receta paso a paso y usos, con secciones para ir directo a lo que buscás",
+      },
+      {
+        tipo: "mejora",
         texto: "¿Es seguro viajar a la Patagonia? — el artículo de preguntas frecuentes (ES y EN) se rehízo: respuesta directa, riesgos por tema (robos, fauna, clima, senderos, salud), cobertura médica para viajeros, teléfonos de emergencia y la fuente oficial con fecha de cada dato",
       },
       {

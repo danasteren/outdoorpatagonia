@@ -16,6 +16,12 @@ Formato:
 
 ---
 
+## 2026-11-30 — Las fichas de gastronomía pueden tener cuerpo largo (`secciones`) y no se leen desde `articles`
+**Decisión:** `GastronomiaEntry` suma `secciones?` (título, ancla, párrafos, lista, pasos y subsecciones H3). Se renderiza después de `descripcion` y antes de la FAQ, con H2/H3 reales. El texto vive en `src/lib/gastronomia/secciones.ts`, no inline en el catálogo.
+**Motivo:** `/gastronomia/[slug]` no lee `articles.content`, así que los textos largos recuperados no se veían. Las fichas con más impresiones (hongo de pino 4.454, morillas 1.589, llao-llao 1.432, kuchen 1.168, escabeche 850, cordero 966 en 28 días) son cortas.
+**Detalle:** cargadas kuchen, mermelada (versión recortada) y escabeche, solo con texto ya existente en `seo/articles/recuperados/`. Sin links internos ni fotos del HTML original. Del escabeche se dejó afuera lo que `hongos-de-pino-en-escabeche.revision.md` marca sin fuente o contradictorio (conservación "varios meses en alacena", origen español, especies de pino, la frase "hongos crudos"); la conservación usa los plazos de la ficha (15 días cerrado, 5 a 7 abierto). La receta y los tiempos de cocción siguen sin verificar (puntos 4, 7 y 9 de la revisión). Sin cambios en AdSlot (el in-article queda después de las secciones), JSON-LD ni hreflang.
+**Estado:** Vigente
+
 ## 2026-11-26 — Filtro de outreach de catálogos turísticos: dominio + frases (2 o más)
 **Decisión:** `looksLikeSpam()` bloquea el dominio `touristfare.com` y cualquier mensaje con 2 o más frases de `OUTREACH_PHRASES` (inglés, minúsculas, asunto + mensaje). Una sola coincidencia no bloquea.
 **Motivo:** el outreach de "directorios de ofertas turísticas" pasaba Turnstile y las frases de lead-gen; frases como "no commission" pueden aparecer solas en una consulta legítima, por eso el umbral de 2.

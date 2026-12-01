@@ -1,6 +1,21 @@
 import type { Relacionado } from "@/lib/relacionados"
+import { SECCIONES_KUCHEN, SECCIONES_MERMELADA, SECCIONES_ESCABECHE } from "./secciones"
 
 export type GastronomiaCategoria = "plato" | "bebida" | "postre" | "condimento" | "conserva" | "ingrediente"
+
+/** Bloque de texto con encabezado. `parrafos`, `lista` y `pasos` se muestran en ese orden, y luego las `subsecciones` (H3). */
+export type GastronomiaSubseccion = {
+  titulo: string
+  parrafos?: string[]
+  lista?: string[]
+  pasos?: string[]
+}
+
+export type GastronomiaSeccion = GastronomiaSubseccion & {
+  /** Ancla (id del H2). */
+  id: string
+  subsecciones?: GastronomiaSubseccion[]
+}
 
 export type GastronomiaEntry = {
   slug: string
@@ -8,6 +23,8 @@ export type GastronomiaEntry = {
   pais: "AR" | "CL" | "AR/CL"
   categoria: GastronomiaCategoria
   descripcion: string[]
+  /** Cuerpo largo opcional: se muestra después de `descripcion` y antes de la FAQ. */
+  secciones?: GastronomiaSeccion[]
   datosExtra: Array<{ label: string; valor: string }>
   faq: Array<{ pregunta: string; respuesta: string }>
   /** Overrides opcionales de SEO title/description. Si no están, se generan desde nombre/descripcion. */
@@ -351,6 +368,7 @@ export const GASTRONOMIA_CATALOG: GastronomiaEntry[] = [
       "Se elabora con hongos de pino frescos recién recolectados en otoño, o rehidratados si están secos, cubiertos en una marinada de vinagre y especias que permite conservarlos varios días. Agregar hojas de laurel y granos de pimienta enteros al escabeche suma aroma. Además del hongo de pino, pueden usarse otras variedades como girgolas, portobellos o champiñones.",
       "El resultado se conserva hasta 15 días cerrado en la heladera, y entre 5 y 7 días una vez abierto el frasco; para conservaciones más prolongadas conviene esterilizar los frascos antes de envasar. Es un aperitivo habitual en picadas y bruschettas, y un acompañamiento clásico de otros platos.",
     ],
+    secciones: SECCIONES_ESCABECHE,
     datosExtra: [
       { label: "Ingrediente base", valor: "Hongo de pino, fresco o rehidratado" },
       { label: "Conservación cerrado", valor: "Hasta 15 días en heladera" },
@@ -377,6 +395,7 @@ export const GASTRONOMIA_CATALOG: GastronomiaEntry[] = [
       "La mermelada de rosa mosqueta es uno de los productos más emblemáticos de la Patagonia argentina: se elabora con el fruto (escaramujo) de la rosa mosqueta, una planta ornamental originaria de Europa que se naturalizó en los valles y montañas del sur y hoy crece de forma silvestre en la región. Su aroma silvestre y sabor intenso la convirtieron en un clásico de la mesa patagónica, y es un buen ejemplo de aprovechamiento sustentable de un recurso que antes se consideraba maleza.",
       "Se consigue sobre todo en ferias artesanales y tiendas de productos regionales de Bariloche, Esquel y El Bolsón. Aporta vitamina C y antioxidantes, y existen variantes elaboradas con miel o stevia en vez de azúcar para quienes buscan una versión más liviana. Se diferencia de la jalea de rosa mosqueta en que esta última se hace solo con el jugo del fruto, mientras que la mermelada conserva parte de la pulpa.",
     ],
+    secciones: SECCIONES_MERMELADA,
     datosExtra: [
       { label: "Fruto utilizado", valor: "Escaramujo de la rosa mosqueta" },
       { label: "Origen de la planta", valor: "Introducida desde Europa" },
@@ -404,6 +423,7 @@ export const GASTRONOMIA_CATALOG: GastronomiaEntry[] = [
       "La colonización alemana del sur de Chile se organizó formalmente a partir de un decreto del gobierno chileno del 27 de junio de 1853, que impulsó la llegada de inmigrantes a la cuenca del lago Llanquihue. Puerto Varas se fundó el 12 de febrero de 1854 con los primeros colonos alemanes instalados en el sector La Fábrica, y Frutillar se fundó el 23 de noviembre de 1856 con 47 familias alemanas asentadas a orillas del lago por orden del entonces presidente Manuel Montt. Esas comunidades trajeron consigo sus recetas de repostería, entre ellas el kuchen.",
       "La versión patagónica se adapta con frutos locales —ciruelas, murtillas, frambuesas— y técnicas propias de la región, aunque mantiene la base de masa y relleno del kuchen alemán original. Ciudades como Frutillar, Puerto Varas y Puerto Montt, todas de fuerte impronta de colonización alemana, son reconocidas por sus pastelerías y cafés especializados en kuchen.",
     ],
+    secciones: SECCIONES_KUCHEN,
     datosExtra: [
       { label: "Origen", valor: "Colonización alemana, siglo XIX" },
       { label: "Decreto de colonización", valor: "27 de junio de 1853" },

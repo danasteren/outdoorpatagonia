@@ -8,6 +8,7 @@ import {
   CATEGORIA_LABELS,
   PAIS_LABELS,
   type GastronomiaCategoria,
+  type GastronomiaSubseccion,
 } from "@/lib/gastronomia/catalog"
 import { fetchWikipediaLeadImage } from "@/lib/apis/wikipedia"
 import { fetchPexelsPhoto } from "@/lib/apis/pexels"
@@ -59,6 +60,32 @@ export async function generateMetadata({
     },
     twitter: { card: "summary_large_image" },
   }
+}
+
+function SeccionCuerpo({ bloque }: { bloque: GastronomiaSubseccion }) {
+  return (
+    <>
+      {bloque.parrafos?.map((p, i) => (
+        <p key={i} className="text-foreground leading-relaxed">
+          {p}
+        </p>
+      ))}
+      {bloque.lista && (
+        <ul className="list-disc pl-6 space-y-1.5 text-foreground leading-relaxed">
+          {bloque.lista.map((li, i) => (
+            <li key={i}>{li}</li>
+          ))}
+        </ul>
+      )}
+      {bloque.pasos && (
+        <ol className="list-decimal pl-6 space-y-1.5 text-foreground leading-relaxed">
+          {bloque.pasos.map((li, i) => (
+            <li key={i}>{li}</li>
+          ))}
+        </ol>
+      )}
+    </>
+  )
 }
 
 export default async function GastronomiaEntryPage({
@@ -151,6 +178,21 @@ export default async function GastronomiaEntryPage({
                 </p>
               ))}
             </div>
+
+            {entry.secciones?.map((sec) => (
+              <section key={sec.id} id={sec.id} className="space-y-4 scroll-mt-24">
+                <h2 className="text-xl font-bold" style={{ fontFamily: "var(--font-playfair)" }}>
+                  {sec.titulo}
+                </h2>
+                <SeccionCuerpo bloque={sec} />
+                {sec.subsecciones?.map((sub) => (
+                  <div key={sub.titulo} className="space-y-3">
+                    <h3 className="text-base font-semibold text-foreground">{sub.titulo}</h3>
+                    <SeccionCuerpo bloque={sub} />
+                  </div>
+                ))}
+              </section>
+            ))}
 
             <AdSlot unit="fichaContenido" />
 
