@@ -3,6 +3,7 @@ import type { GastronomiaSeccion } from "./catalog"
 const BO_CAA_2025 = "https://www.boletinoficial.gob.ar/detalleAviso/primera/322986/1"
 const FICHA_42 = "https://alimentosargentinos.magyp.gob.ar/HomeAlimentos/Nutricion/fichaspdf/Ficha_42_Hongoscomestibles.pdf"
 const SENASA_BOTULISMO = "https://www.argentina.gob.ar/node/356889"
+const GUIA_BOTULISMO_2016 = "https://bancos.salud.gob.ar/sites/default/files/2020-10/26-2016-guia-botulismo-alimentario.pdf"
 const RIO_NEGRO_BOTULISMO = "https://rionegro.gov.ar/articulo/57263/recomendaciones-para-prevenir-el-botulismo"
 
 /**
@@ -255,9 +256,12 @@ export const SECCIONES_ESCABECHE: GastronomiaSeccion[] = [
       "Según el Senasa (23 de enero de 2023), el botulismo es una enfermedad transmitida por alimentos causada por una neurotoxina que produce la bacteria Clostridium botulinum. La bacteria está presente en el suelo y en el agua, resiste las altas temperaturas y se desarrolla en ausencia de oxígeno, como ocurre principalmente en conservas.",
       "El Senasa señala como más sensibles los alimentos envasados y esterilizados con técnicas deficientes, y entre los productos mixtos (de origen vegetal y animal) menciona los preparados como escabeches «con un pH final no adecuado», que define como igual o mayor a 4,5, porque permite el desarrollo y la producción de toxinas. Recomienda elegir productos elaborados que cuenten con las aprobaciones de las autoridades sanitarias (número de RNE y de RNPA en la etiqueta) y no consumir conservas de origen desconocido o sin etiquetas.",
       "El Ministerio de Salud de Río Negro (29 de diciembre de 2025) indica que las conservas con un incorrecto tratamiento térmico y de baja acidez son propicias para el desarrollo de la bacteria, y recomienda buscar asesoramiento técnico para garantizar la calidad sanitaria de las conservas caseras. También recomienda calentar las conservas caseras antes de consumirlas y guardarlas en la heladera una vez abiertas.",
+      "La Guía de prevención, diagnóstico, tratamiento y vigilancia epidemiológica del botulismo alimentario (Programa Nacional de Prevención y Control de las Intoxicaciones, Ministerio de Salud de la Nación, edición 2016) indica que la bacteria se desarrolla y produce toxina con un pH mayor de 4,5 y una temperatura superior a 10 °C. Entre las conservas caseras que causan los casos incluye las de origen vegetal (champiñones entre ellas) y, para los escabeches, repite el criterio de pH final igual o mayor a 4,5. En una nota al pie recuerda que el Código Alimentario Argentino pide que la fase líquida de los escabechados estabilizados tenga, a 20 °C, un pH no superior a 4,3. La guía no trata específicamente los hongos silvestres ni da pautas sobre conservar en aceite.",
+      "Sobre el tratamiento térmico, la misma guía dice que el baño María (hasta 100 °C) no alcanza para destruir las esporas y que para eso hacen falta temperaturas de esterilización cercanas a 121 °C durante 15 a 20 minutos, según el alimento. Recomienda evitar preparar conservas si no se tienen los conocimientos y los elementos para regular pH, actividad de agua y tratamiento térmico. Como la toxina es termolábil, aconseja no consumir una conserva casera directo del envase y calentarla cerca de 100 °C durante 30 minutos, de preferencia con el envase cerrado sumergido en agua, y advierte que el desarrollo de la bacteria y de la toxina generalmente no cambia el aspecto, el olor ni el sabor del alimento.",
     ],
     fuentes: [
       { label: "Senasa, pautas para la prevención del botulismo", url: SENASA_BOTULISMO },
+      { label: "Ministerio de Salud de la Nación, Guía de botulismo alimentario 2016 (PDF)", url: GUIA_BOTULISMO_2016 },
       { label: "Ministerio de Salud de Río Negro, recomendaciones para prevenir el botulismo", url: RIO_NEGRO_BOTULISMO },
     ],
   },
