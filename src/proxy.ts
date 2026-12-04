@@ -15,8 +15,14 @@ export async function proxy(request: NextRequest) {
   if (pathname.startsWith(UPLOADS_PREFIX) && pathname.length > UPLOADS_PREFIX.length) {
     const base = (process.env.NEXT_PUBLIC_SUPABASE_URL ?? "").trim().replace(/\/+$/, "");
     if (base) {
+      // El bucket guarda solo originales: "-300x200" y "-scaled" se sacan
+      // (misma regla que originalPath en src/lib/legacy-images.ts).
+      const path = pathname
+        .slice(UPLOADS_PREFIX.length)
+        .replace(/-\d+x\d+(\.\w+)$/, "$1")
+        .replace(/-scaled(\.\w+)$/, "$1");
       return NextResponse.redirect(
-        `${base}/storage/v1/object/public/wp-uploads/${pathname.slice(UPLOADS_PREFIX.length)}${request.nextUrl.search}`,
+        `${base}/storage/v1/object/public/wp-uploads/${path}${request.nextUrl.search}`,
         301
       );
     }
