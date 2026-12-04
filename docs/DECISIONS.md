@@ -16,6 +16,12 @@ Formato:
 
 ---
 
+## 2026-12-04 — Escabeche de hongos: preparación y conservación repuestas solo con fuentes oficiales citadas
+**Decisión:** la ficha `/gastronomia/hongos-de-pino-en-escabeche` vuelve a tener preparación y conservación, pero cada bloque va atribuido y con link (`fuentes` en `GastronomiaSubseccion`): forma de consumo de Suillus luteus según el CAA (art. 1249 bis, Resolución Conjunta 4/2025, BO 26/03/2025), receta de la Ficha 42 del Ministerio de Agricultura (2015) y riesgo de botulismo según el Senasa (2023) y el Ministerio de Salud de Río Negro (2025). Las dos temáticas (consumo del hongo / conserva casera) van en secciones separadas. Se mantiene el aviso de riesgos.
+**Motivo:** regla "datos solo de fuentes oficiales". Complementa 2026-12-04 (sin receta): no la reemplaza en lo que sigue sin fuente (no hay plazo de conservación, porque ninguna fuente leída lo da para este escabeche).
+**Detalle:** sin cifras de memoria. La receta reproduce lo que dice la ficha (no especifica especie, ni vida útil, ni pH). Del Ministerio de Salud de Río Negro no se copió el tiempo de calentado (el texto dice «10, 20 minutos» con coma). No se usó la nota de Mendoza (es de tomate). La Boletín Oficial y las notas provinciales se leyeron con un fetch que resume; la Ficha 42 y el Senasa, completos. La Guía de Botulismo 2016 no se pudo leer (la URL de Mendoza redirige): queda pendiente en STATUS si no se encontró otra copia oficial.
+**Estado:** Vigente
+
 ## 2026-12-04 — Escabeche de hongos sin receta ni conserva; mermelada alineada con el recorte
 **Decisión:** la ficha `/gastronomia/hongos-de-pino-en-escabeche` ya no trae receta, tiempos de cocción, acidez ni plazos de conservación (se sacaron de `secciones`, descripción, datos, FAQ y metas). Muestra un aviso visible (`aviso` en `GastronomiaEntry`) sobre los riesgos de la conserva casera de hongos y remite a información oficial, sin números. En la mermelada se sacaron de descripción, datos y FAQ vitamina C, antioxidantes, sistema inmunológico, ferias y conservación, como ya hacía el recorte del 2026-11-12.
 **Motivo:** regla "datos solo de fuentes oficiales" y riesgo de seguridad alimentaria (botulismo, acidez, hongos silvestres): la receta no estaba verificada. Reemplaza en parte a 2026-11-30, que había dejado la receta y los plazos de la ficha "sin verificar".

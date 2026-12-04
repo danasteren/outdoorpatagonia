@@ -1,5 +1,10 @@
 import type { GastronomiaSeccion } from "./catalog"
 
+const BO_CAA_2025 = "https://www.boletinoficial.gob.ar/detalleAviso/primera/322986/1"
+const FICHA_42 = "https://alimentosargentinos.magyp.gob.ar/HomeAlimentos/Nutricion/fichaspdf/Ficha_42_Hongoscomestibles.pdf"
+const SENASA_BOTULISMO = "https://www.argentina.gob.ar/node/356889"
+const RIO_NEGRO_BOTULISMO = "https://rionegro.gov.ar/articulo/57263/recomendaciones-para-prevenir-el-botulismo"
+
 /**
  * Cuerpo largo de las fichas, con texto ya publicado en los artículos recuperados
  * (seo/articles/recuperados/). Sin datos nuevos.
@@ -194,15 +199,14 @@ export const SECCIONES_MERMELADA: GastronomiaSeccion[] = [
 ]
 
 // Se dejó afuera lo que la revisión del artículo (hongos-de-pino-en-escabeche.revision.md) marca
-// sin fuente o contradictorio. Desde 2026-12-04 tampoco lleva receta, tiempos ni plazos de
-// conservación: son una conserva casera de hongos silvestres y no están verificados contra fuente
-// oficial (ver docs/DECISIONS.md). Solo queda lo descriptivo.
+// sin fuente o contradictorio. Receta, tiempos y conservación: solo lo que dicen las fuentes
+// oficiales citadas en cada bloque (ver docs/DECISIONS.md, 2026-12-04). Sin cifras de memoria.
 export const SECCIONES_ESCABECHE: GastronomiaSeccion[] = [
   {
     id: "que-son",
     titulo: "¿Qué son los hongos de pino en escabeche?",
     parrafos: [
-      "Los hongos de pino en escabeche son una conserva elaborada con hongos comestibles recolectados en los bosques patagónicos. Se cocinan y se conservan en una mezcla de vinagre, aceite, ajo y especias, que les da un sabor intenso, ácido y condimentado.",
+      "Los hongos de pino en escabeche son una preparación de hongos comestibles recolectados en los bosques patagónicos, conservados en vinagre. Más abajo está lo que dicen las fuentes oficiales sobre cómo se consumen estos hongos, una receta publicada por el Ministerio de Agricultura y los riesgos de las conservas caseras.",
     ],
   },
   {
@@ -211,6 +215,50 @@ export const SECCIONES_ESCABECHE: GastronomiaSeccion[] = [
     parrafos: [
       "La Patagonia, especialmente sus zonas boscosas, ofrece un hábitat ideal para hongos como el Suillus luteus (conocido como hongo de pino o slippery jack). La cosecha se hace en otoño, preferentemente después de lluvias moderadas y con buen tiempo.",
       "Para preservar el ecosistema y asegurar cosechas futuras, hay que recolectar solo ejemplares maduros y evitar dañar el micelio, además de evitar el uso de bolsas de plástico, que aceleran la descomposición. Muchos recolectores experimentados devuelven los restos al lugar donde los encontraron o bajo pinos en zonas húmedas: esta práctica favorece la reproducción natural y promueve una recolección sostenible.",
+    ],
+  },
+  {
+    id: "forma-de-consumo",
+    titulo: "Cómo se debe consumir el hongo de pino según el Código Alimentario Argentino",
+    parrafos: [
+      "Según el Código Alimentario Argentino (CAA), el hongo de pino (Suillus luteus), junto con Suillus granulatus y Suillus lakei, figura entre los hongos silvestres comestibles (art. 1249). El art. 1249 bis fija su modo de consumo como «cocidos mínimo 10 minutos».",
+      "Ese modo de consumo es una indicación sobre el hongo, no una receta de escabeche. Según el mismo artículo, cuando el producto no se comercializa en las formas de consumo que el artículo establece, el rótulo debe indicar la forma de uso recomendada.",
+      "Los dos artículos están en el texto sustituido por la Resolución Conjunta 4/2025 de la Secretaría de Gestión Sanitaria y la Secretaría de Agricultura, Ganadería y Pesca, firmada el 14 de marzo de 2025 y publicada en el Boletín Oficial el 26 de marzo de 2025.",
+    ],
+    fuentes: [{ label: "Boletín Oficial, Resolución Conjunta 4/2025 (arts. 1249 y 1249 bis del CAA)", url: BO_CAA_2025 }],
+  },
+  {
+    id: "receta-ministerio",
+    titulo: "Receta de hongos al escabeche del Ministerio de Agricultura",
+    parrafos: [
+      "La Ficha 42 «Hongos comestibles, una suave delicia» (Nutrición y Educación Alimentaria, Ministerio de Agricultura, Ganadería y Pesca, agosto de 2015) incluye una receta de hongos al escabeche. Es una receta general para hongos comestibles: la ficha no la presenta específicamente para el hongo de pino, y no indica cuánto tiempo se conserva el escabeche ni menciona el pH final ni el botulismo.",
+      "Ingredientes que lista la ficha: hongos frescos (grandes cortados o pequeños enteros), vinagre, agua, especias (clavo de olor, pimienta, estragón) y aceite.",
+    ],
+    subsecciones: [
+      {
+        titulo: "Preparación según la ficha",
+        pasos: [
+          "Hacer una mezcla de una parte de agua con dos partes de vinagre, incorporar los hongos y hervir por 20 minutos.",
+          "Unos minutos antes de cumplir ese tiempo, incorporar las especias.",
+          "Colar los hongos y colocarlos en un frasco previamente esterilizado.",
+          "Cubrir aproximadamente 1/4 de los hongos con vinagre y completar el resto con aceite.",
+        ],
+        fuentes: [{ label: "Ministerio de Agricultura, Ficha 42 «Hongos comestibles» (PDF)", url: FICHA_42 }],
+      },
+    ],
+  },
+  {
+    id: "botulismo",
+    titulo: "Conservas caseras y botulismo: lo que dicen los organismos oficiales",
+    parrafos: [
+      "Esta sección es independiente de las anteriores: habla del riesgo de las conservas caseras en general, no de la forma de consumo del hongo.",
+      "Según el Senasa (23 de enero de 2023), el botulismo es una enfermedad transmitida por alimentos causada por una neurotoxina que produce la bacteria Clostridium botulinum. La bacteria está presente en el suelo y en el agua, resiste las altas temperaturas y se desarrolla en ausencia de oxígeno, como ocurre principalmente en conservas.",
+      "El Senasa señala como más sensibles los alimentos envasados y esterilizados con técnicas deficientes, y entre los productos mixtos (de origen vegetal y animal) menciona los preparados como escabeches «con un pH final no adecuado», que define como igual o mayor a 4,5, porque permite el desarrollo y la producción de toxinas. Recomienda elegir productos elaborados que cuenten con las aprobaciones de las autoridades sanitarias (número de RNE y de RNPA en la etiqueta) y no consumir conservas de origen desconocido o sin etiquetas.",
+      "El Ministerio de Salud de Río Negro (29 de diciembre de 2025) indica que las conservas con un incorrecto tratamiento térmico y de baja acidez son propicias para el desarrollo de la bacteria, y recomienda buscar asesoramiento técnico para garantizar la calidad sanitaria de las conservas caseras. También recomienda calentar las conservas caseras antes de consumirlas y guardarlas en la heladera una vez abiertas.",
+    ],
+    fuentes: [
+      { label: "Senasa, pautas para la prevención del botulismo", url: SENASA_BOTULISMO },
+      { label: "Ministerio de Salud de Río Negro, recomendaciones para prevenir el botulismo", url: RIO_NEGRO_BOTULISMO },
     ],
   },
   {

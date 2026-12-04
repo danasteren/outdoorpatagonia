@@ -84,6 +84,19 @@ function SeccionCuerpo({ bloque }: { bloque: GastronomiaSubseccion }) {
           ))}
         </ol>
       )}
+      {bloque.fuentes && (
+        <p className="text-sm text-muted-foreground leading-relaxed">
+          Fuente:{" "}
+          {bloque.fuentes.map((f, i) => (
+            <span key={f.url}>
+              {i > 0 && " · "}
+              <a href={f.url} target="_blank" rel="noopener noreferrer" className="underline">
+                {f.label}
+              </a>
+            </span>
+          ))}
+        </p>
+      )}
     </>
   )
 }

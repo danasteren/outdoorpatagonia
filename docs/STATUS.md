@@ -105,7 +105,6 @@ Se corren a mano en el SQL Editor de Supabase. Cada archivo termina con un inser
 
 ## Próximo
 
-- **Reponer la receta del escabeche de hongos (hoy sacada)**: hace falta una fuente oficial que se pueda citar: texto vigente del Código Alimentario Argentino sobre conservas vegetales (verificar capítulo y artículo en el sitio de ANMAT; no se pudo confirmar en la búsqueda del 2026-12-04) y las recomendaciones de ANMAT / Ministerio de Salud de la Nación sobre botulismo y conservas caseras (los comunicados provinciales las citan, pero hay que leer la fuente nacional). Sin eso no se vuelve a publicar receta, tiempos ni plazos. Con la fuente, repetir el criterio en la receta de la mermelada (envasado) si se repone.
 - **Tulipanes de Trevelin, después del 7/11/2026**: el artículo dice "temporada 2026" y $45.000. Para 2027, revisar la página oficial de entradas y actualizar fechas y precio en `seo/articles/` + `scripts/upsert_articles.py`.
 - `parques/catalog.ts` (Aysén) no coincide con CONAF (lo encontró la rutina en la guía de Coyhaique): Cerro Castillo dice 179.550 ha (CONAF: 143.502 ha) y "75 km" desde Coyhaique (CONAF: 64 km); Queulat dice "200 km (3.5h)" desde Coyhaique (CONAF: 165 km). Revisar las fichas contra la fuente.
 - `parques/catalog.ts` (Chiloé) dice 43.057 ha y "vuelo directo desde Santiago a Castro… o ferry a Chaitén / Quellón"; CONAF dice 42.567 ha. Revisar la ficha contra la fuente.
