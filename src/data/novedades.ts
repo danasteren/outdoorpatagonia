@@ -22,7 +22,7 @@ export const novedades: VersionNovedades[] = [
     cambios: [
       {
         tipo: "mejora",
-        texto: "Fichas de gastronomía más completas — kuchen, mermelada de rosa mosqueta y hongos de pino en escabeche suman historia, variantes, receta paso a paso y usos, con secciones para ir directo a lo que buscás",
+        texto: "Fichas de gastronomía más completas — kuchen, mermelada de rosa mosqueta y hongos de pino en escabeche suman historia, variantes y usos (y las recetas de kuchen y mermelada), con secciones para ir directo a lo que buscás",
       },
       {
         tipo: "mejora",

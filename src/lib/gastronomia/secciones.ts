@@ -194,8 +194,9 @@ export const SECCIONES_MERMELADA: GastronomiaSeccion[] = [
 ]
 
 // Se dejó afuera lo que la revisión del artículo (hongos-de-pino-en-escabeche.revision.md) marca
-// sin fuente o contradictorio: conservación "varios meses en alacena", origen español del escabeche
-// y especies de pino. Los plazos de conservación son los que ya muestra la ficha.
+// sin fuente o contradictorio. Desde 2026-12-04 tampoco lleva receta, tiempos ni plazos de
+// conservación: son una conserva casera de hongos silvestres y no están verificados contra fuente
+// oficial (ver docs/DECISIONS.md). Solo queda lo descriptivo.
 export const SECCIONES_ESCABECHE: GastronomiaSeccion[] = [
   {
     id: "que-son",
@@ -213,43 +214,6 @@ export const SECCIONES_ESCABECHE: GastronomiaSeccion[] = [
     ],
   },
   {
-    id: "receta",
-    titulo: "Receta paso a paso de hongos de pino en escabeche",
-    subsecciones: [
-      {
-        titulo: "Ingredientes",
-        lista: [
-          "300 g de hongos frescos (hongos de pino, gírgolas o similares)",
-          "2 zanahorias grandes",
-          "2 cebollas medianas",
-          "3 dientes de ajo",
-          "Hojas de laurel",
-          "1 taza de aceite de girasol",
-          "1 taza de vinagre blanco",
-          "2 tazas de agua",
-          "Condimentos: sal, pimienta, pimentón, orégano",
-        ],
-      },
-      {
-        titulo: "Preparación",
-        pasos: [
-          "Usá hongos limpios y bien identificados.",
-          "Lavá las zanahorias, pelalas y cortalas en rodajas finas. Ponelas en una olla con los condimentos y todos los líquidos. Cocinalas hasta que estén casi tiernas.",
-          "Pelá las cebollas y cortalas en rodajas de 1 cm de grosor, y pelá el ajo. Agregalos a la olla y cocinalos durante 5 minutos.",
-          "Agregá los hongos y cociná 2 minutos más. Apagá el fuego.",
-          "Dejá enfriar y guardá en frascos esterilizados.",
-        ],
-      },
-    ],
-  },
-  {
-    id: "conservacion",
-    titulo: "Conservación",
-    parrafos: [
-      "Cerrado, el escabeche se conserva hasta 15 días en la heladera; una vez abierto, conviene consumirlo dentro de los 5 a 7 días. Para evitar la contaminación, usá siempre utensilios limpios y no devuelvas al frasco lo ya usado.",
-    ],
-  },
-  {
     id: "usos-culinarios",
     titulo: "Usos en la cocina patagónica",
     parrafos: [
@@ -259,18 +223,18 @@ export const SECCIONES_ESCABECHE: GastronomiaSeccion[] = [
   {
     id: "variaciones",
     titulo: "Variaciones comunes: gírgolas y portobellos",
-    parrafos: ["Si no conseguís hongos de pino, la receta se adapta fácilmente a otras variedades:"],
+    parrafos: ["Además del hongo de pino, en escabeche también se usan otras variedades:"],
     lista: [
       "Gírgolas (Pleurotus ostreatus): textura carnosa y sabor suave.",
-      "Portobellos: sabor más intenso, ideales para escabeches fuertes.",
-      "Champiñones blancos: una opción económica y fácil de conseguir.",
+      "Portobellos: sabor más intenso.",
+      "Champiñones blancos: fáciles de conseguir.",
     ],
   },
   {
     id: "conclusion",
     titulo: "Conclusión",
     parrafos: [
-      "Los hongos de pino en escabeche no son solo una receta: son una expresión cultural de la Patagonia. Conectan el saber de la conservación, la cosecha consciente y el disfrute de sabores silvestres únicos.",
+      "Los hongos de pino en escabeche no son solo una receta: son una expresión cultural de la Patagonia. Conectan la cocina de conservas, la cosecha consciente y el disfrute de sabores silvestres únicos.",
     ],
   },
 ]

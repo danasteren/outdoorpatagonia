@@ -179,6 +179,12 @@ export default async function GastronomiaEntryPage({
               ))}
             </div>
 
+            {entry.aviso && (
+              <p role="note" className="rounded-lg border border-amber-300 bg-amber-50 p-4 text-sm leading-relaxed text-amber-950">
+                {entry.aviso}
+              </p>
+            )}
+
             {entry.secciones?.map((sec) => (
               <section key={sec.id} id={sec.id} className="space-y-4 scroll-mt-24">
                 <h2 className="text-xl font-bold" style={{ fontFamily: "var(--font-playfair)" }}>

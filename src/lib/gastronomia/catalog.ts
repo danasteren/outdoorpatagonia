@@ -26,6 +26,8 @@ export type GastronomiaEntry = {
   /** Cuerpo largo opcional: se muestra después de `descripcion` y antes de la FAQ. */
   secciones?: GastronomiaSeccion[]
   datosExtra: Array<{ label: string; valor: string }>
+  /** Aviso visible arriba del cuerpo (por ejemplo, riesgos de una preparación). */
+  aviso?: string
   faq: Array<{ pregunta: string; respuesta: string }>
   /** Overrides opcionales de SEO title/description. Si no están, se generan desde nombre/descripcion. */
   metaTitle?: string
@@ -360,27 +362,24 @@ export const GASTRONOMIA_CATALOG: GastronomiaEntry[] = [
     nombre: "Hongos de pino en escabeche",
     pais: "AR",
     categoria: "conserva",
-    metaTitle: "Hongos de Pino en Escabeche: Receta Patagónica",
+    metaTitle: "Hongos de Pino en Escabeche: Qué Son y Cómo Se Usan",
     metaDescription:
-      "Receta patagónica de hongos de pino en escabeche: ingredientes, marinada con laurel y pimienta en grano, y cómo conservarlos hasta 15 días en la heladera.",
+      "Hongos de pino en escabeche en la Patagonia: qué son, de dónde vienen, con qué se sirven y por qué la conserva casera de hongos requiere información oficial.",
     descripcion: [
       "En la Patagonia, donde los bosques de coníferas cubren vastas extensiones y la cultura del forrajeo silvestre resurgió con fuerza, los hongos de pino en escabeche se ganaron un lugar propio en la cocina regional. Es una preparación que conserva los sabores de temporada y aprovecha, de forma ancestral y sustentable, lo que ofrece el bosque.",
-      "Se elabora con hongos de pino frescos recién recolectados en otoño, o rehidratados si están secos, cubiertos en una marinada de vinagre y especias que permite conservarlos varios días. Agregar hojas de laurel y granos de pimienta enteros al escabeche suma aroma. Además del hongo de pino, pueden usarse otras variedades como girgolas, portobellos o champiñones.",
-      "El resultado se conserva hasta 15 días cerrado en la heladera, y entre 5 y 7 días una vez abierto el frasco; para conservaciones más prolongadas conviene esterilizar los frascos antes de envasar. Es un aperitivo habitual en picadas y bruschettas, y un acompañamiento clásico de otros platos.",
+      "Se elabora con hongos de pino recolectados en otoño, cubiertos en una marinada de vinagre y especias. Además del hongo de pino, se usan otras variedades como girgolas, portobellos o champiñones. Es un aperitivo habitual en picadas y bruschettas, y un acompañamiento clásico de otros platos.",
     ],
+    aviso:
+      "Importante: la conserva casera de hongos tiene riesgos para la salud, entre ellos el botulismo, y los hongos silvestres deben estar bien identificados. Esta página no trae receta ni plazos de conservación: antes de preparar o conservar hongos en casa, consultá la información oficial de la ANMAT y del Ministerio de Salud.",
     secciones: SECCIONES_ESCABECHE,
     datosExtra: [
-      { label: "Ingrediente base", valor: "Hongo de pino, fresco o rehidratado" },
-      { label: "Conservación cerrado", valor: "Hasta 15 días en heladera" },
-      { label: "Conservación abierto", valor: "5 a 7 días" },
-      { label: "Tip de conservación", valor: "Laurel y pimienta en grano en el escabeche" },
+      { label: "Ingrediente base", valor: "Hongo de pino" },
+      { label: "Temporada de recolección", valor: "Otoño" },
       { label: "Otros hongos usables", valor: "Girgolas, portobellos, champiñones" },
     ],
     faq: [
-      { pregunta: "¿Qué tipos de hongos se pueden usar para escabeche?", respuesta: "Los más comunes son los de pino, girgolas, portobellos y champiñones." },
-      { pregunta: "¿Cuánto dura el escabeche de hongos en la heladera?", respuesta: "Hasta 15 días cerrado. Una vez abierto, se recomienda consumir en 5 a 7 días." },
-      { pregunta: "¿Se puede hacer escabeche con hongos secos?", respuesta: "Sí, deben hidratarse previamente. El sabor y la textura cambian respecto al hongo fresco." },
-      { pregunta: "¿Es necesario esterilizar los frascos?", respuesta: "Sí, especialmente para conservación prolongada." },
+      { pregunta: "¿Qué tipos de hongos se usan para escabeche?", respuesta: "Los más comunes son los de pino, girgolas, portobellos y champiñones." },
+      { pregunta: "¿Es seguro hacer conserva casera de hongos?", respuesta: "Tiene riesgos, entre ellos el botulismo. Antes de preparar o conservar hongos en casa, consultá la información oficial de la ANMAT y del Ministerio de Salud; esta página no incluye receta ni plazos." },
       { pregunta: "¿Dónde se consiguen hongos de pino en Argentina?", respuesta: "Se recolectan en otoño en la Patagonia o se compran a productores locales." },
     ],
     coverImageUrl: "https://outdoorpatagonia.dreamhosters.com/wp-content/uploads/2025/06/hongos-de-pino-en-escabeche-outdoor-patagonia.jpg",
@@ -392,21 +391,17 @@ export const GASTRONOMIA_CATALOG: GastronomiaEntry[] = [
     pais: "AR",
     categoria: "conserva",
     descripcion: [
-      "La mermelada de rosa mosqueta es uno de los productos más emblemáticos de la Patagonia argentina: se elabora con el fruto (escaramujo) de la rosa mosqueta, una planta ornamental originaria de Europa que se naturalizó en los valles y montañas del sur y hoy crece de forma silvestre en la región. Su aroma silvestre y sabor intenso la convirtieron en un clásico de la mesa patagónica, y es un buen ejemplo de aprovechamiento sustentable de un recurso que antes se consideraba maleza.",
-      "Se consigue sobre todo en ferias artesanales y tiendas de productos regionales de Bariloche, Esquel y El Bolsón. Aporta vitamina C y antioxidantes, y existen variantes elaboradas con miel o stevia en vez de azúcar para quienes buscan una versión más liviana. Se diferencia de la jalea de rosa mosqueta en que esta última se hace solo con el jugo del fruto, mientras que la mermelada conserva parte de la pulpa.",
+      "La mermelada de rosa mosqueta es uno de los productos más emblemáticos de la Patagonia argentina: se elabora con el fruto (escaramujo) de la rosa mosqueta, una planta introducida desde Europa que crece de forma silvestre en la región. Es un clásico de la mesa patagónica.",
+      "Existen variantes elaboradas con miel o stevia en vez de azúcar. Se diferencia de la jalea de rosa mosqueta en que esta última se hace solo con el jugo del fruto, mientras que la mermelada conserva parte de la pulpa.",
     ],
     secciones: SECCIONES_MERMELADA,
     datosExtra: [
       { label: "Fruto utilizado", valor: "Escaramujo de la rosa mosqueta" },
       { label: "Origen de la planta", valor: "Introducida desde Europa" },
       { label: "Zona de referencia", valor: "Bariloche, El Bolsón, Esquel" },
-      { label: "Beneficio destacado", valor: "Alto contenido de vitamina C" },
       { label: "Variante sin azúcar", valor: "Con miel o stevia" },
     ],
     faq: [
-      { pregunta: "¿Qué beneficios tiene la mermelada de rosa mosqueta?", respuesta: "Aporta vitamina C, antioxidantes y ayuda a fortalecer el sistema inmunológico." },
-      { pregunta: "¿Dónde se consigue la mejor mermelada de rosa mosqueta?", respuesta: "En ferias artesanales de la Patagonia y tiendas de productos regionales, especialmente en Bariloche, Esquel y El Bolsón." },
-      { pregunta: "¿Cómo conservar la mermelada casera?", respuesta: "En frascos esterilizados, en un lugar fresco y oscuro. Una vez abierta, conservar en la heladera." },
       { pregunta: "¿Qué diferencia hay entre la mermelada y la jalea de mosqueta?", respuesta: "La jalea se hace solo con el jugo del fruto, mientras que la mermelada conserva parte de la pulpa." },
       { pregunta: "¿Se puede hacer sin azúcar?", respuesta: "Sí, se puede elaborar con miel o stevia manteniendo su sabor característico." },
     ],

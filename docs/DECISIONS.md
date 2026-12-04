@@ -16,6 +16,12 @@ Formato:
 
 ---
 
+## 2026-12-04 — Escabeche de hongos sin receta ni conserva; mermelada alineada con el recorte
+**Decisión:** la ficha `/gastronomia/hongos-de-pino-en-escabeche` ya no trae receta, tiempos de cocción, acidez ni plazos de conservación (se sacaron de `secciones`, descripción, datos, FAQ y metas). Muestra un aviso visible (`aviso` en `GastronomiaEntry`) sobre los riesgos de la conserva casera de hongos y remite a información oficial, sin números. En la mermelada se sacaron de descripción, datos y FAQ vitamina C, antioxidantes, sistema inmunológico, ferias y conservación, como ya hacía el recorte del 2026-11-12.
+**Motivo:** regla "datos solo de fuentes oficiales" y riesgo de seguridad alimentaria (botulismo, acidez, hongos silvestres): la receta no estaba verificada. Reemplaza en parte a 2026-11-30, que había dejado la receta y los plazos de la ficha "sin verificar".
+**Detalle:** `metaTitle` y `metaDescription` del escabeche dejan de prometer "receta" (la ficha tiene ~850 impresiones: medir CTR). Se corrigió el ítem de novedades que decía "receta paso a paso" para el escabeche. Sin cambios en kuchen, otras fichas ni AdSlot. Lo que queda sin fuente en la mermelada (nombre científico, cosecha, receta y proporciones) está listado en el recorte y no estaba en el alcance.
+**Estado:** Vigente
+
 ## 2026-11-30 — Las fichas de gastronomía pueden tener cuerpo largo (`secciones`) y no se leen desde `articles`
 **Decisión:** `GastronomiaEntry` suma `secciones?` (título, ancla, párrafos, lista, pasos y subsecciones H3). Se renderiza después de `descripcion` y antes de la FAQ, con H2/H3 reales. El texto vive en `src/lib/gastronomia/secciones.ts`, no inline en el catálogo.
 **Motivo:** `/gastronomia/[slug]` no lee `articles.content`, así que los textos largos recuperados no se veían. Las fichas con más impresiones (hongo de pino 4.454, morillas 1.589, llao-llao 1.432, kuchen 1.168, escabeche 850, cordero 966 en 28 días) son cortas.
