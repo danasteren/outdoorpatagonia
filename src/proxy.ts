@@ -7,6 +7,21 @@ export async function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
   const segments = pathname.split("/").filter(Boolean);
 
+  // Fotos de WordPress: /wp-content/uploads/<ruta> → misma ruta en el bucket
+  // público wp-uploads de Supabase. Por prefijo, sin consultar la base. El
+  // destino es otro host, así que no hay bucle aunque la ruta no exista.
+  // trim(): la env var en Vercel trae un salto de línea al final.
+  const UPLOADS_PREFIX = "/wp-content/uploads/";
+  if (pathname.startsWith(UPLOADS_PREFIX) && pathname.length > UPLOADS_PREFIX.length) {
+    const base = (process.env.NEXT_PUBLIC_SUPABASE_URL ?? "").trim().replace(/\/+$/, "");
+    if (base) {
+      return NextResponse.redirect(
+        `${base}/storage/v1/object/public/wp-uploads/${pathname.slice(UPLOADS_PREFIX.length)}${request.nextUrl.search}`,
+        301
+      );
+    }
+  }
+
   // Artículos viejos absorbidos por una guía de /destinos o una ficha de
   // catálogo (ver src/lib/article-redirects.ts). Real HTTP 301: redirect()
   // inside a page component only produces a 200 + meta-refresh in this
@@ -135,6 +150,9 @@ export async function proxy(request: NextRequest) {
 
 export const config = {
   matcher: [
+    // El matcher general excluye las extensiones de imagen: las fotos viejas
+    // de WordPress necesitan su propia entrada.
+    "/wp-content/uploads/:path*",
     "/((?!_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*)",
   ],
 };

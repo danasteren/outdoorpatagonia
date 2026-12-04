@@ -2,7 +2,7 @@
 
 > Lo actualiza Code al final de cada tarea (ver Workflow en `CLAUDE.md`). Se escribe corto: el detalle de lo que ve el lector está en `src/data/novedades.ts`, el de los cambios en `git log` y los porqués en `docs/DECISIONS.md`.
 
-_Última actualización: 2026-11-30_
+_Última actualización: 2026-12-04_
 
 ## Hecho (a grandes rasgos)
 
@@ -52,6 +52,8 @@ _Última actualización: 2026-11-30_
 - 2026-11-26: el formulario de contacto descarta el outreach de catálogos turísticos (touristfare.com): dominio en `SPAM_EMAIL_DOMAINS` y grupo `OUTREACH_PHRASES` (2 o más coincidencias) en `looksLikeSpam()`; el script de listado repite ambos. Probado: el mensaje de ejemplo da true; una consulta de operador y una de turista en inglés (con una sola frase suelta) dan false. Build OK.
 
 - 2026-11-30: fichas de gastronomía con cuerpo largo (campo `secciones`, decisión 2026-11-30). Cargadas kuchen, mermelada y escabeche. Probado en build de producción: 200, un h1, H2/H3 nuevos, mismos anuncios, JSON-LD y hreflang; sin overflow horizontal a 375 px. **Falta:** morillas, hongo de pino, llao-llao y cordero (los de más impresiones) siguen sin cuerpo largo; la receta del escabeche sigue sin verificar contra fuente oficial.
+
+- 2026-12-04: 301 de `/wp-content/uploads/<ruta>` al bucket `wp-uploads` de Supabase, por prefijo y sin consultar la base (punto 7 de la auditoría; entrada propia en el `matcher` porque el general excluye las extensiones de imagen). Build de producción local: 3 rutas dan 301 con destino 200; una inexistente da 301 → 400 de Supabase, sin bucle. **Muestra de 20 fotos** de las páginas con más impresiones en imágenes: 20 de 20 existen, pero es una muestra sesgada (son las que el sitio ya muestra). **Las variantes `-300x200` dan 400** (el bucket guarda solo originales). **Pendiente de la usuaria:** excluir `/wp-content/uploads/` de la regla del firewall de Vercel; sin eso el 301 no se ve en producción (403).
 
 ## En curso
 

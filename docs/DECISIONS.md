@@ -16,6 +16,12 @@ Formato:
 
 ---
 
+## 2026-12-04 — Fotos viejas de WordPress: 301 por prefijo al bucket de Supabase
+**Decisión:** `src/proxy.ts` redirige con 301 `/wp-content/uploads/<ruta>` a `<SUPABASE_URL>/storage/v1/object/public/wp-uploads/<ruta>` (con `trim()`), sin consultar la base y conservando la query.
+**Motivo:** la búsqueda de imágenes tenía 83.970 impresiones y 187 clics en 28 días (auditoría del 29/10, punto 7) y esas URLs daban error.
+**Detalle:** el `matcher` general excluye `.jpg`, `.png` y similares, así que se sumó `/wp-content/uploads/:path*`. Destino en otro host: no hay bucle. Rutas inexistentes terminan en el 400 de Supabase. Las variantes de tamaño (`-300x200`, `-scaled`) no existen en el bucket y dan 400; no se resolvieron acá (quedó fuera del alcance). Opción para después: sacar el sufijo con regex en el proxy, como ya hace `originalPath` en `legacy-images.ts`. Las fotos que no se recuperaron del hosting viejo (54% según la auditoría de contenido) tampoco tienen copia. Falta la regla del firewall de Vercel (de la usuaria).
+**Estado:** Vigente
+
 ## 2026-12-04 — Escabeche de hongos: preparación y conservación repuestas solo con fuentes oficiales citadas
 **Decisión:** la ficha `/gastronomia/hongos-de-pino-en-escabeche` vuelve a tener preparación y conservación, pero cada bloque va atribuido y con link (`fuentes` en `GastronomiaSubseccion`): forma de consumo de Suillus luteus según el CAA (art. 1249 bis, Resolución Conjunta 4/2025, BO 26/03/2025), receta de la Ficha 42 del Ministerio de Agricultura (2015) y riesgo de botulismo según el Senasa (2023) y el Ministerio de Salud de Río Negro (2025). Las dos temáticas (consumo del hongo / conserva casera) van en secciones separadas. Se mantiene el aviso de riesgos.
 **Motivo:** regla "datos solo de fuentes oficiales". Complementa 2026-12-04 (sin receta): no la reemplaza en lo que sigue sin fuente (no hay plazo de conservación, porque ninguna fuente leída lo da para este escabeche).
