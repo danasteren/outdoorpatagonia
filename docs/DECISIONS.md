@@ -16,6 +16,12 @@ Formato:
 
 ---
 
+## 2026-12-12 — Escabeche de hongos: se corrige el modo de consumo de Suillus luteus y se saca la receta de la Ficha 42
+**Decisión:** (1) El art. 1249 bis (Resolución Conjunta 4/2025, BO 26/03/2025) asigna a *Suillus luteus* (con *S. granulatus*, *S. lakei* y *Ganoderma lucidum*) «cocidos y desecados»; «cocidos mínimo 10 minutos» es de las *Morchella*. La ficha decía lo contrario: corregido (sección, FAQ). (2) Se sacaron los pasos, ingredientes y tiempos de la receta de la Ficha 42: queda el link atribuido y la aclaración de que el documento no informa pH final ni tratamiento térmico de esterilización (solo pide un frasco esterilizado). (3) La ficha no afirma a qué especie corresponde «cocidos en vinagre o escabechado»: se sacó toda mención. (4) El link de la Guía de Botulismo 2016 (PRECOTOX) pasa a la copia del Gobierno de Mendoza.
+**Motivo:** regla "datos solo de fuentes oficiales"; el error de (1) venía de leer mal la tabla aplanada del BO (el modo de consumo va después de la lista de especies). Reemplaza en parte a 2026-12-04 (preparación y conservación repuestas): lo de la receta y el «mínimo 10 minutos».
+**Detalle:** el texto del BO se leyó completo del aviso 322986. **No verificado:** desde este entorno no abrieron ni `bancos.salud.gob.ar` (timeout) ni la copia de Mendoza (301 a una portada), así que las cifras de la guía (pH 4,5, 10 °C, 4,3 a 20 °C, 121 °C, 100 °C por 30 min) siguen como las dejó la lectura del 2026-12-04 en una copia de la ATA y no se recontrastaron; tampoco abrió el Anexo II del Acta CONAL 138 (404), así que no se comparó con el BO. Pendiente: abrir el PDF desde Argentina o desde el navegador de la usuaria.
+**Estado:** Vigente
+
 ## 2026-12-04 — Fotos viejas de WordPress: 301 por prefijo al bucket de Supabase
 **Decisión:** `src/proxy.ts` redirige con 301 `/wp-content/uploads/<ruta>` a `<SUPABASE_URL>/storage/v1/object/public/wp-uploads/<ruta>` (con `trim()`), sin consultar la base y conservando la query.
 **Motivo:** la búsqueda de imágenes tenía 83.970 impresiones y 187 clics en 28 días (auditoría del 29/10, punto 7) y esas URLs daban error.

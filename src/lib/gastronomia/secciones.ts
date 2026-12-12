@@ -3,7 +3,7 @@ import type { GastronomiaSeccion } from "./catalog"
 const BO_CAA_2025 = "https://www.boletinoficial.gob.ar/detalleAviso/primera/322986/1"
 const FICHA_42 = "https://alimentosargentinos.magyp.gob.ar/HomeAlimentos/Nutricion/fichaspdf/Ficha_42_Hongoscomestibles.pdf"
 const SENASA_BOTULISMO = "https://www.argentina.gob.ar/node/356889"
-const GUIA_BOTULISMO_2016 = "https://bancos.salud.gob.ar/sites/default/files/2020-10/26-2016-guia-botulismo-alimentario.pdf"
+const GUIA_BOTULISMO_2016 = "https://www.mendoza.gov.ar/salud/wp-content/uploads/sites/16/2016/01/Guia-Botulismo-Alimentario-2016.pdf"
 const RIO_NEGRO_BOTULISMO = "https://rionegro.gov.ar/articulo/57263/recomendaciones-para-prevenir-el-botulismo"
 
 /**
@@ -207,7 +207,7 @@ export const SECCIONES_ESCABECHE: GastronomiaSeccion[] = [
     id: "que-son",
     titulo: "¿Qué son los hongos de pino en escabeche?",
     parrafos: [
-      "Los hongos de pino en escabeche son una preparación de hongos comestibles recolectados en los bosques patagónicos, conservados en vinagre. Más abajo está lo que dicen las fuentes oficiales sobre cómo se consumen estos hongos, una receta publicada por el Ministerio de Agricultura y los riesgos de las conservas caseras.",
+      "Los hongos de pino en escabeche son una preparación de hongos comestibles recolectados en los bosques patagónicos, conservados en vinagre. Más abajo está lo que dicen las fuentes oficiales sobre cómo se consumen estos hongos, lo que dice el Ministerio de Agricultura sobre los hongos al escabeche y los riesgos de las conservas caseras.",
     ],
   },
   {
@@ -222,7 +222,7 @@ export const SECCIONES_ESCABECHE: GastronomiaSeccion[] = [
     id: "forma-de-consumo",
     titulo: "Cómo se debe consumir el hongo de pino según el Código Alimentario Argentino",
     parrafos: [
-      "Según el Código Alimentario Argentino (CAA), el hongo de pino (Suillus luteus), junto con Suillus granulatus y Suillus lakei, figura entre los hongos silvestres comestibles (art. 1249). El art. 1249 bis fija su modo de consumo como «cocidos mínimo 10 minutos».",
+      "Según el Código Alimentario Argentino (CAA), el hongo de pino (Suillus luteus), junto con Suillus granulatus y Suillus lakei, figura entre los hongos silvestres comestibles (art. 1249). El art. 1249 bis fija para estas especies el modo de consumo «cocidos y desecados».",
       "Ese modo de consumo es una indicación sobre el hongo, no una receta de escabeche. Según el mismo artículo, cuando el producto no se comercializa en las formas de consumo que el artículo establece, el rótulo debe indicar la forma de uso recomendada.",
       "Los dos artículos están en el texto sustituido por la Resolución Conjunta 4/2025 de la Secretaría de Gestión Sanitaria y la Secretaría de Agricultura, Ganadería y Pesca, firmada el 14 de marzo de 2025 y publicada en el Boletín Oficial el 26 de marzo de 2025.",
     ],
@@ -230,23 +230,11 @@ export const SECCIONES_ESCABECHE: GastronomiaSeccion[] = [
   },
   {
     id: "receta-ministerio",
-    titulo: "Receta de hongos al escabeche del Ministerio de Agricultura",
+    titulo: "Hongos al escabeche en la Ficha 42 del Ministerio de Agricultura",
     parrafos: [
-      "La Ficha 42 «Hongos comestibles, una suave delicia» (Nutrición y Educación Alimentaria, Ministerio de Agricultura, Ganadería y Pesca, agosto de 2015) incluye una receta de hongos al escabeche. Es una receta general para hongos comestibles: la ficha no la presenta específicamente para el hongo de pino, y no indica cuánto tiempo se conserva el escabeche ni menciona el pH final ni el botulismo.",
-      "Ingredientes que lista la ficha: hongos frescos (grandes cortados o pequeños enteros), vinagre, agua, especias (clavo de olor, pimienta, estragón) y aceite.",
+      "La Ficha 42 «Hongos comestibles, una suave delicia» (Nutrición y Educación Alimentaria, Ministerio de Agricultura, Ganadería y Pesca, agosto de 2015) incluye una receta de hongos al escabeche. Es una receta general para hongos comestibles, no específica del hongo de pino. El documento no informa el pH final del escabeche ni un tratamiento térmico de esterilización, y no indica cuánto tiempo se conserva. Por eso esta ficha no reproduce sus pasos: se consulta en el documento original, junto con las advertencias de la sección siguiente.",
     ],
-    subsecciones: [
-      {
-        titulo: "Preparación según la ficha",
-        pasos: [
-          "Hacer una mezcla de una parte de agua con dos partes de vinagre, incorporar los hongos y hervir por 20 minutos.",
-          "Unos minutos antes de cumplir ese tiempo, incorporar las especias.",
-          "Colar los hongos y colocarlos en un frasco previamente esterilizado.",
-          "Cubrir aproximadamente 1/4 de los hongos con vinagre y completar el resto con aceite.",
-        ],
-        fuentes: [{ label: "Ministerio de Agricultura, Ficha 42 «Hongos comestibles» (PDF)", url: FICHA_42 }],
-      },
-    ],
+    fuentes: [{ label: "Ministerio de Agricultura, Ficha 42 «Hongos comestibles» (PDF)", url: FICHA_42 }],
   },
   {
     id: "botulismo",
@@ -261,7 +249,7 @@ export const SECCIONES_ESCABECHE: GastronomiaSeccion[] = [
     ],
     fuentes: [
       { label: "Senasa, pautas para la prevención del botulismo", url: SENASA_BOTULISMO },
-      { label: "Ministerio de Salud de la Nación, Guía de botulismo alimentario 2016 (PDF)", url: GUIA_BOTULISMO_2016 },
+      { label: "Ministerio de Salud de la Nación (PRECOTOX), Guía de botulismo alimentario, edición 2016 (PDF, copia del Gobierno de Mendoza)", url: GUIA_BOTULISMO_2016 },
       { label: "Ministerio de Salud de Río Negro, recomendaciones para prevenir el botulismo", url: RIO_NEGRO_BOTULISMO },
     ],
   },

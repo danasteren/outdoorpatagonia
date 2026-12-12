@@ -55,6 +55,8 @@ _Última actualización: 2026-12-04_
 
 - 2026-12-04: 301 de `/wp-content/uploads/<ruta>` al bucket `wp-uploads` de Supabase, por prefijo y sin consultar la base (punto 7 de la auditoría; entrada propia en el `matcher` porque el general excluye las extensiones de imagen). Build de producción local: 3 rutas dan 301 con destino 200; una inexistente da 301 → 400 de Supabase, sin bucle. **Muestra de 20 fotos** de las páginas con más impresiones en imágenes: 20 de 20 existen, pero es una muestra sesgada (son las que el sitio ya muestra). Las variantes `-300x200` y `-scaled` se resuelven al original en el mismo proxy (probado: 301 con destino 200). **Pendiente de la usuaria:** excluir `/wp-content/uploads/` de la regla del firewall de Vercel; sin eso el 301 no se ve en producción (403).
 
+- 2026-12-12: escabeche: corregido el modo de consumo de Suillus luteus («cocidos y desecados», no «mínimo 10 minutos»), sin los pasos de la receta de la Ficha 42 (queda el link) y link de la Guía de Botulismo 2016 a la copia de Mendoza (decisión 2026-12-12). Build OK. **Sin verificar:** las cifras de la guía y el Acta CONAL 138 (ningún PDF abrió desde acá); hay que abrir ambos desde Argentina y confirmar que el link de Mendoza abre.
+
 ## En curso
 
 - **Guías de destino** (prioridad #1 de contenido). Las hechas son los archivos de `src/lib/destinos/guias/` (los PR de contenido no actualizan este archivo); orden en `seo/destinos-prioridad.md`. Las produce la rutina `guia-destino-diaria`.

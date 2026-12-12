@@ -366,7 +366,7 @@ export const GASTRONOMIA_CATALOG: GastronomiaEntry[] = [
     categoria: "conserva",
     metaTitle: "Hongos de Pino en Escabeche: Qué Son y Cómo Se Usan",
     metaDescription:
-      "Hongos de pino en escabeche: cómo se consumen según el Código Alimentario Argentino, la receta del Ministerio de Agricultura y los riesgos de la conserva casera según el Senasa.",
+      "Hongos de pino en escabeche: cómo se consumen según el Código Alimentario Argentino, lo que publica el Ministerio de Agricultura y los riesgos de la conserva casera según el Senasa.",
     descripcion: [
       "En la Patagonia, donde los bosques de coníferas cubren vastas extensiones y la cultura del forrajeo silvestre resurgió con fuerza, los hongos de pino en escabeche se ganaron un lugar propio en la cocina regional. Es una preparación que conserva los sabores de temporada y aprovecha, de forma ancestral y sustentable, lo que ofrece el bosque.",
       "Se elabora con hongos de pino recolectados en otoño, cubiertos en una marinada de vinagre y especias. Además del hongo de pino, se usan otras variedades como girgolas, portobellos o champiñones. Es un aperitivo habitual en picadas y bruschettas, y un acompañamiento clásico de otros platos.",
@@ -381,9 +381,9 @@ export const GASTRONOMIA_CATALOG: GastronomiaEntry[] = [
     ],
     faq: [
       { pregunta: "¿Qué tipos de hongos se usan para escabeche?", respuesta: "Los más comunes son los de pino, girgolas, portobellos y champiñones." },
-      { pregunta: "¿Cuánto hay que cocinar el hongo de pino según el Código Alimentario Argentino?", respuesta: "El art. 1249 bis del CAA (texto de la Resolución Conjunta 4/2025, Boletín Oficial del 26/03/2025) fija para Suillus luteus el modo de consumo «cocidos mínimo 10 minutos»." },
+      { pregunta: "¿Cómo se debe consumir el hongo de pino según el Código Alimentario Argentino?", respuesta: "El art. 1249 bis del CAA (texto de la Resolución Conjunta 4/2025, Boletín Oficial del 26/03/2025) fija para Suillus luteus el modo de consumo «cocidos y desecados»." },
       { pregunta: "¿Qué dice el Senasa sobre los escabeches caseros y el botulismo?", respuesta: "El Senasa advierte que los escabeches con un pH final igual o mayor a 4,5 permiten el desarrollo de las toxinas de Clostridium botulinum, y recomienda elegir conservas con las aprobaciones sanitarias (RNE y RNPA)." },
-      { pregunta: "¿Hay una receta oficial de hongos al escabeche?", respuesta: "El Ministerio de Agricultura publica una en la Ficha 42 «Hongos comestibles» (2015), que esta ficha reproduce. La ficha no indica cuánto se conserva el escabeche ni menciona el pH ni el botulismo." },
+      { pregunta: "¿Hay una receta oficial de hongos al escabeche?", respuesta: "El Ministerio de Agricultura publica una receta general de hongos al escabeche en la Ficha 42 «Hongos comestibles» (2015), que esta ficha no reproduce. El documento no informa el pH final ni un tratamiento térmico de esterilización, y no indica cuánto se conserva el escabeche." },
       { pregunta: "¿Dónde se consiguen hongos de pino en Argentina?", respuesta: "Se recolectan en otoño en la Patagonia o se compran a productores locales." },
     ],
     coverImageUrl: "https://outdoorpatagonia.dreamhosters.com/wp-content/uploads/2025/06/hongos-de-pino-en-escabeche-outdoor-patagonia.jpg",
