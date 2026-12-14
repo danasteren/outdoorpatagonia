@@ -4,6 +4,7 @@ const BO_CAA_2025 = "https://www.boletinoficial.gob.ar/detalleAviso/primera/3229
 const FICHA_42 = "https://alimentosargentinos.magyp.gob.ar/HomeAlimentos/Nutricion/fichaspdf/Ficha_42_Hongoscomestibles.pdf"
 const SENASA_BOTULISMO = "https://www.argentina.gob.ar/node/356889"
 const GUIA_BOTULISMO_2016 = "https://www.mendoza.gov.ar/salud/wp-content/uploads/sites/16/2016/01/Guia-Botulismo-Alimentario-2016.pdf"
+const CIEFAP_HONGOS = "https://rionegro.gov.ar/download/archivos/00012533.pdf"
 const RIO_NEGRO_BOTULISMO = "https://rionegro.gov.ar/articulo/57263/recomendaciones-para-prevenir-el-botulismo"
 
 /**
@@ -276,5 +277,152 @@ export const SECCIONES_ESCABECHE: GastronomiaSeccion[] = [
     parrafos: [
       "Los hongos de pino en escabeche no son solo una receta: son una expresión cultural de la Patagonia. Conectan la cocina de conservas, la cosecha consciente y el disfrute de sabores silvestres únicos.",
     ],
+  },
+]
+
+// Hongo de pino. Fuentes: guía del CIEFAP (Barroetaveña, Toledo y Rajchenberg, 2016, publicada por el
+// Gobierno de Río Negro), Ficha 42 del Ministerio de Agricultura y CAA art. 1249 bis (texto leído
+// completo el 2026-12-12, ver docs/DECISIONS.md). Sin cifras ni datos de otra fuente. Las fuentes
+// leídas no informan permisos ni restricciones de recolección: no se afirma nada al respecto.
+export const SECCIONES_HONGO_DE_PINO: GastronomiaSeccion[] = [
+  {
+    id: "que-es-y-donde-crece",
+    titulo: "Qué es el hongo de pino y dónde crece en la Patagonia",
+    parrafos: [
+      "El hongo de pino (Suillus luteus) también se llama «hongo del pino» o «boletus». Según la guía de hongos silvestres comestibles del CIEFAP (Centro de Investigación y Extensión Forestal Andino Patagónico, 2016, publicada por el Gobierno de Río Negro), es un hongo micorrícico: su micelio se asocia con las raíces finas de los árboles, de los que recibe compuestos orgánicos, y a cambio les entrega agua y nutrientes minerales. Fructifica solitario o en racimos sobre el suelo.",
+      "En la Patagonia (Río Negro, Chubut y Neuquén) fructifica en plantaciones de pino ponderosa y también de pino radiata, en sitios con alto contenido de materia orgánica y de humedad en el suelo, con mucha cobertura de hierbas, poca de árboles y un mantillo poco profundo. La guía lo describe como una especie de amplia distribución mundial, asociada a especies del género Pinus en Europa y Estados Unidos.",
+      "Es una de las especies más estudiadas de la región por su aceptación entre los consumidores y su buena disponibilidad. El CIEFAP la cuenta entre los principales productos no madereros de las plantaciones de coníferas y señala que en la Patagonia se aprovecha localmente y se vende fresca, seca o en conservas.",
+    ],
+    fuentes: [{ label: "CIEFAP, guía de hongos silvestres comestibles (PDF)", url: CIEFAP_HONGOS }],
+  },
+  {
+    id: "como-se-reconoce",
+    titulo: "Cómo se reconoce, según el CIEFAP",
+    parrafos: [
+      "Esta descripción es la que publica el CIEFAP; sirve de referencia y no reemplaza la identificación de un especialista. Según la guía:",
+    ],
+    lista: [
+      "Color: variable, de castaño a ocre amarillento, con zonas cremas y violáceas que suelen aparecer en ejemplares adultos o con poca humedad.",
+      "Sombrero: hemisférico algo cónico a convexo cuando es joven, se aplana con la madurez; de 5 a 12 cm de diámetro. La cutícula se separa con facilidad y por completo de la carne. La superficie es muy viscosa y pegajosa, sobre todo en ambientes húmedos.",
+      "Parte de abajo: tiene tubos o poros (no laminillas), de color crema cuando es joven, que se vuelven amarillo ocráceos y luego café al envejecer.",
+      "Pie: sólido, cilíndrico, a veces curvado, de 3 a 4 cm de largo y 1 a 2 cm de diámetro, fibroso, compacto y seco, amarillo pálido con puntos glandulares en la parte superior.",
+      "Anillo: fibriloso, conspicuo, persistente, blanquecino con tintes vináceos.",
+      "Carne: gruesa, tierna, blanca a amarillenta; el sombrero es esponjoso y el pie más consistente. Aroma suavemente frutado, sabor delicado y dulce.",
+    ],
+    subsecciones: [
+      {
+        titulo: "Con qué se puede confundir",
+        parrafos: [
+          "El CIEFAP advierte que, al recolectar Suillus, es posible confundirse con otros hongos parecidos. Tricholoma muricatum puede parecerse a un Suillus visto desde arriba, pero tiene el sombrero pardo vináceo, la superficie no glutinosa y, debajo, laminillas blancas cremosas en lugar de la «esponja» amarilla. Es una especie tóxica que puede provocar indigestiones.",
+          "Entre los Suillus comestibles, la guía indica que Suillus lakei se distingue fácilmente del hongo de pino porque tiene escamas marrones sobre el sombrero y poros más grandes e irregulares.",
+        ],
+        fuentes: [{ label: "CIEFAP, guía de hongos silvestres comestibles (PDF)", url: CIEFAP_HONGOS }],
+      },
+    ],
+  },
+  {
+    id: "cuando-se-recolecta",
+    titulo: "Cuándo y cómo se recolecta",
+    parrafos: [
+      "Según el CIEFAP, el hongo de pino aparece con mayor frecuencia y abundancia en otoño y, eventualmente, en primaveras lluviosas. Los hongos aparecen de manera errática, pero siempre asociados a mayor humedad del sustrato; la guía recomienda caminar las plantaciones para detectar los sectores más productivos. También señala que la productividad varía mucho de un año a otro, según la combinación de temperatura y precipitaciones.",
+      "Para recolectar, la guía indica llevar un cesto o contenedor rígido y un cuchillo de acero inoxidable bien afilado, para cortar rápido y evitar tironeos. No recomienda bolsas plásticas: los hongos necesitan respirar y las bolsas condensan humedad y aceleran la putrefacción.",
+    ],
+    lista: [
+      "Evitar el material sobremaduro, al que le falta turgencia y perdió su coloración característica: en el hongo de pino, la «esponja» debe ser amarillo límpido o ligeramente castaña.",
+      "Evitar también el material muy inmaduro: si se espera, la cosecha puede ser más voluminosa y provechosa.",
+      "Verificar en todo momento que se está recolectando la especie comestible.",
+      "Recolectar solo lo que se va a consumir o procesar. El CIEFAP aclara que es mejor dejar en el lugar el material que no se va a aprovechar, porque representa nuevos propágulos de la especie para los años siguientes.",
+    ],
+    subsecciones: [
+      {
+        titulo: "Permisos y reglas del lugar",
+        parrafos: [
+          "Las fuentes oficiales leídas para esta ficha no informan permisos ni restricciones para recolectar hongos, por eso acá no se afirma nada al respecto. Antes de salir, consultá con la autoridad del lugar donde pensás recolectar.",
+        ],
+      },
+    ],
+    fuentes: [{ label: "CIEFAP, guía de hongos silvestres comestibles (PDF)", url: CIEFAP_HONGOS }],
+  },
+  {
+    id: "como-se-consume",
+    titulo: "Cómo se consume con seguridad: cocido o desecado",
+    parrafos: [
+      "El hongo de pino no se come crudo. El Código Alimentario Argentino (art. 1249 bis, texto de la Resolución Conjunta 4/2025, Boletín Oficial del 26/03/2025) fija para Suillus luteus el modo de consumo «cocidos y desecados». El CIEFAP coincide: «debe consumirse luego de secado o, si fresco, bien cocido», ya que de lo contrario puede generar descomposturas.",
+      "La guía agrega que es necesario retirar la cutícula del sombrero y que, en ocasiones, también hay que sacar la esponja a la que se adhieren restos de hojas o tierra. Además, ubica a la especie entre las conocidas como alergénicas cuando se cocina en fresco: no debe servirse sin avisar a los comensales.",
+    ],
+    subsecciones: [
+      {
+        titulo: "Recomendaciones del CIEFAP al comer hongos silvestres",
+        lista: [
+          "No consumir hongos sobremaduros o en degradación: la intoxicación con hongos suele deberse al mal estado del producto.",
+          "No comer cantidades muy grandes.",
+          "La primera vez que se prueba una especie, comer una porción pequeña y esperar unas horas para ver si hay alguna reacción adversa.",
+          "No mezclar varios hongos en una preparación si no se consumieron antes por separado.",
+        ],
+      },
+    ],
+    fuentes: [
+      { label: "Boletín Oficial, Resolución Conjunta 4/2025 (arts. 1249 y 1249 bis del CAA)", url: BO_CAA_2025 },
+      { label: "CIEFAP, guía de hongos silvestres comestibles (PDF)", url: CIEFAP_HONGOS },
+    ],
+  },
+  {
+    id: "limpieza",
+    titulo: "Limpieza",
+    parrafos: [
+      "El CIEFAP recomienda limpiar los hongos en el campo, apenas se cosechan, con un cuchillo y un cepillo, para sacar la tierra y la hojarasca pegada, y retirar los gusanos y larvas que se vean, porque pueden reproducirse y atacar la cosecha. Hay que usar la menor cantidad de agua posible: los hongos la absorben rápido, se les diluye el sabor y quedan glutinosos al cocinarlos. Si tienen mucha tierra y no sirve otro método, la guía prefiere lavarlos rápido antes que dejarlos sucios, y secarlos con papel absorbente.",
+      "Para el hongo de pino, además, se saca la piel viscosa del sombrero antes de cocinarlo o deshidratarlo. La Ficha 42 del Ministerio de Agricultura es general para hongos comestibles (no para esta especie) y recomienda no pelar los hongos: para el hongo de pino vale lo que indica el CIEFAP.",
+    ],
+    fuentes: [
+      { label: "CIEFAP, guía de hongos silvestres comestibles (PDF)", url: CIEFAP_HONGOS },
+      { label: "Ministerio de Agricultura, Ficha 42 «Hongos comestibles» (PDF)", url: FICHA_42 },
+    ],
+  },
+  {
+    id: "secado",
+    titulo: "Cómo se secan los hongos de pino",
+    parrafos: [
+      "Según el CIEFAP, el deshidratado es la manera más fácil y satisfactoria de preservar los hongos. Se cortan en fetas de aproximadamente 0,5 cm de espesor, según el tamaño, y se colocan en una fuente de calor: luz solar, el aire caliente de sectores altos de una casa, un calefactor, un deshidratador de verduras o una sala de secado, según los volúmenes que se procesen. Los detalles del método están en De Michelis y Rajchenberg (2007), citado por la guía.",
+      "Si llovió mucho antes de cosechar, los hongos tienen mucha agua y al cocinarlos quedan insípidos y glutinosos: la guía recomienda en ese caso cortarlos en tajadas, secarlos para concentrar el sabor y almacenarlos para consumirlos después.",
+      "Ya deshidratado, el hongo de pino toma un sabor amaderado y ahumado, aroma intenso y textura carnosa y tierna, y conserva el color amarillo si se procesó bien.",
+    ],
+    subsecciones: [
+      {
+        titulo: "Cómo se rehidratan",
+        parrafos: [
+          "Se colocan en un recipiente con agua tibia durante 30 minutos o, si hay apuro, se sumergen en agua a ebullición y se cocinan a fuego lento durante 10 minutos. El líquido de rehidratación puede guardarse para sopas y salsas, por ejemplo congelado en una cubetera.",
+        ],
+      },
+    ],
+    fuentes: [{ label: "CIEFAP, guía de hongos silvestres comestibles (PDF)", url: CIEFAP_HONGOS }],
+  },
+  {
+    id: "conservacion",
+    titulo: "Conservación: secos, frescos y congelados",
+    parrafos: [
+      "El CIEFAP indica que al hongo de pino se lo conserva comúnmente deshidratado por largo tiempo. La Ficha 42 del Ministerio de Agricultura coincide en que los hongos secos se usan tradicionalmente porque permiten almacenarlos durante meses, e incluso pueden guardarse en el freezer por más tiempo. Ninguna de las dos fuentes da un plazo máximo para los secos.",
+    ],
+    lista: [
+      "Frescos: en heladera a 4 °C duran, como máximo, 7 días según la especie, con pérdida rápida de sabor y aroma. La guía recomienda una bandeja cubierta con film y evitar frascos o envases herméticos, que provocan condensación. Los ejemplares guardados en heladera presentan pardeamiento.",
+      "Congelados: el hongo de pino puede escaldarse y congelarse hasta 9 meses, aunque se acentúa la textura gomosa. Para escaldar, la guía indica cortar en trozos de 3 a 4 cm, hervirlos 2 o 3 minutos en agua con sal, enfriarlos bajo agua fría, escurrirlos y llevarlos al freezer a -18 °C.",
+      "Conservas: el CIEFAP aclara que deben prepararse de manera segura, con estrictos procedimientos y proporciones. Los riesgos que advierten los organismos oficiales están en la ficha del escabeche.",
+    ],
+    fuentes: [
+      { label: "CIEFAP, guía de hongos silvestres comestibles (PDF)", url: CIEFAP_HONGOS },
+      { label: "Ministerio de Agricultura, Ficha 42 «Hongos comestibles» (PDF)", url: FICHA_42 },
+    ],
+    enlaces: [
+      { label: "Hongos de pino en escabeche: forma de consumo según el CAA y riesgos de la conserva casera", href: "/gastronomia/hongos-de-pino-en-escabeche" },
+    ],
+  },
+  {
+    id: "usos",
+    titulo: "Usos en la cocina",
+    parrafos: [
+      "El CIEFAP destaca su alto valor gastronómico y económico. En su recetario incluye al hongo de pino en preparaciones como el paté de hongos (con hongos secos rehidratados), los hongos en canapé y la pizza de hongos y cebollas glaseadas; para cualquier Suillus, la guía sugiere sacar la piel del sombrero antes de cocinarlo o deshidratarlo.",
+      "La guía también recomienda no ahogar los hongos en especias, manteca, sal, ajo o aceite de oliva, y no cocinarlos al vapor ni en olla a presión. Otra de las preparaciones regionales es el escabeche, que tiene su propia ficha.",
+    ],
+    fuentes: [{ label: "CIEFAP, guía de hongos silvestres comestibles (PDF)", url: CIEFAP_HONGOS }],
+    enlaces: [{ label: "Ver la ficha de los hongos de pino en escabeche", href: "/gastronomia/hongos-de-pino-en-escabeche" }],
   },
 ]

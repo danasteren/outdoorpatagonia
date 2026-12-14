@@ -84,6 +84,19 @@ function SeccionCuerpo({ bloque }: { bloque: GastronomiaSubseccion }) {
           ))}
         </ol>
       )}
+      {bloque.enlaces && (
+        <p className="text-sm leading-relaxed">
+          Ver también:{" "}
+          {bloque.enlaces.map((e, i) => (
+            <span key={e.href}>
+              {i > 0 && " · "}
+              <Link href={e.href} className="underline">
+                {e.label}
+              </Link>
+            </span>
+          ))}
+        </p>
+      )}
       {bloque.fuentes && (
         <p className="text-sm text-muted-foreground leading-relaxed">
           Fuente:{" "}

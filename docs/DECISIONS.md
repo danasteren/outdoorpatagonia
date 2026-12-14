@@ -16,6 +16,12 @@ Formato:
 
 ---
 
+## 2026-12-13 — Hongo de pino: cuerpo largo solo con CIEFAP, Ficha 42 y CAA; sin reglas de recolección
+**Decisión:** la ficha `/gastronomia/hongo-de-pino-recoleccion-secado-usos` pasa a `secciones` con la guía de hongos silvestres comestibles del CIEFAP (2016, publicada por Río Negro), la Ficha 42 y el CAA. Se sacó lo que no tenía fuente: propiedades nutricionales (la Ficha 42 es general, no de esta especie), «años sin perder aroma», devolver restos para favorecer brotes (el CIEFAP solo dice dejar en el lugar lo que no se aprovecha), criterios de identificación propios. No se afirma nada sobre permisos ni restricciones de recolección.
+**Motivo:** regla "datos solo de fuentes oficiales" y seguridad (hongos silvestres).
+**Detalle:** el CIEFAP coincide con el CAA en «secos o, si frescos, bien cocidos». Para la limpieza prevalece el CIEFAP (retirar la cutícula) sobre la Ficha 42 (general, «nunca pelar»). Del recetario del CIEFAP solo van las recetas asignadas a Suillus (el risotto es de Rhizopogon). La búsqueda de reglas en parques solo trajo notas de prensa, no normativa oficial: queda afuera. El BO bloquea el acceso automatizado; no se reconfirmó el art. 1249 bis hoy (vale la lectura del 2026-12-12).
+**Estado:** Vigente
+
 ## 2026-12-12 — Escabeche de hongos: se corrige el modo de consumo de Suillus luteus y se saca la receta de la Ficha 42
 **Decisión:** (1) El art. 1249 bis (Resolución Conjunta 4/2025, BO 26/03/2025) asigna a *Suillus luteus* (con *S. granulatus*, *S. lakei* y *Ganoderma lucidum*) «cocidos y desecados»; «cocidos mínimo 10 minutos» es de las *Morchella*. La ficha decía lo contrario: corregido (sección, FAQ). (2) Se sacaron los pasos, ingredientes y tiempos de la receta de la Ficha 42: queda el link atribuido y la aclaración de que el documento no informa pH final ni tratamiento térmico de esterilización (solo pide un frasco esterilizado). (3) La ficha no afirma a qué especie corresponde «cocidos en vinagre o escabechado»: se sacó toda mención. (4) El link de la Guía de Botulismo 2016 (PRECOTOX) pasa a la copia del Gobierno de Mendoza.
 **Motivo:** regla "datos solo de fuentes oficiales"; el error de (1) venía de leer mal la tabla aplanada del BO (el modo de consumo va después de la lista de especies). Reemplaza en parte a 2026-12-04 (preparación y conservación repuestas): lo de la receta y el «mínimo 10 minutos».

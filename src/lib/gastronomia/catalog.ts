@@ -1,5 +1,5 @@
 import type { Relacionado } from "@/lib/relacionados"
-import { SECCIONES_KUCHEN, SECCIONES_MERMELADA, SECCIONES_ESCABECHE } from "./secciones"
+import { SECCIONES_KUCHEN, SECCIONES_MERMELADA, SECCIONES_ESCABECHE, SECCIONES_HONGO_DE_PINO } from "./secciones"
 
 export type GastronomiaCategoria = "plato" | "bebida" | "postre" | "condimento" | "conserva" | "ingrediente"
 
@@ -11,6 +11,8 @@ export type GastronomiaSubseccion = {
   pasos?: string[]
   /** Fuentes oficiales del bloque: se muestran como links debajo del texto. */
   fuentes?: Array<{ label: string; url: string }>
+  /** Links internos a otras fichas, debajo del texto. */
+  enlaces?: Array<{ label: string; href: string }>
 }
 
 export type GastronomiaSeccion = GastronomiaSubseccion & {
@@ -328,29 +330,31 @@ export const GASTRONOMIA_CATALOG: GastronomiaEntry[] = [
     nombre: "Hongo de pino",
     pais: "AR",
     categoria: "ingrediente",
-    metaTitle: "Hongo de Pino (Suillus luteus): Cómo Identificarlo y Secarlo",
+    metaTitle: "Hongo de Pino (Suillus luteus): Cómo se Seca y se Consume",
     metaDescription:
-      "El hongo de pino (Suillus luteus) crece bajo pinos patagónicos: sombrero castaño viscoso, tallo claro. Cómo identificarlo, cosecharlo en otoño y secarlo.",
+      "Hongo de pino (Suillus luteus) en la Patagonia: cómo se reconoce, cuándo se recolecta, cómo se limpia, se seca y se consume (cocido o desecado), según el CIEFAP y el CAA.",
     descripcion: [
-      "El hongo de pino (Suillus luteus) crece en simbiosis con los pinos, en densos bosques de coníferas patagónicos, debajo de las acículas (hojas de pino). Se identifica por un sombrero de color castaño oscuro a ocre amarillento, liso y viscoso, y un tallo firme y claro; un ejemplar sano tiene la base esponjosa amarillenta, sin manchas oscuras ni partes blandas. Se recolecta sobre todo en otoño, y de forma menos común a inicios de primavera.",
-      "Para cosecharlo se corta con un cuchillo limpio y afilado en la base del tallo, cuidando no dañar el micelio, o se extrae con un giro suave desde la base. Una práctica de recolectores locales es devolver al bosque los restos de la limpieza —esponja del sombrero, pedazos de tallo— cerca del punto de recolección, ya que puede favorecer nuevos brotes en la misma temporada o al año siguiente.",
-      "Por su alto contenido de agua, conviene ponerlos a secar apenas se recolectan: se retira la piel viscosa del sombrero, se raspa la parte esponjosa inferior si está dañada y se limpia el tallo, todo en seco, sin lavar con agua. Se dejan reposar una noche extendidos sobre papel, y al día siguiente se secan al aire libre o enhebrados y colgados en un lugar seco y ventilado, hasta quedar con textura crocante. Bien secos y guardados en un lugar fresco, oscuro y seco —agregar hojas de laurel ayuda a la conservación—, se mantienen por meses o incluso años sin perder aroma.",
-      "Además de usarse secos y rehidratados en salteados, risottos o pastas, una de las preparaciones más destacadas en la Patagonia es el escabeche de hongos de pino frescos. Nutricionalmente aportan proteínas, vitaminas del grupo B, vitamina D, antioxidantes y minerales como zinc y selenio, con bajo contenido de grasas. La recolección sostenible —nunca agotar todos los ejemplares de un mismo grupo— es clave para que el hongo siga reproduciéndose.",
+      "El hongo de pino (Suillus luteus) es un hongo comestible que, en la Patagonia, fructifica sobre todo en otoño en plantaciones de pino ponderosa y radiata de Río Negro, Chubut y Neuquén (CIEFAP). Según el Código Alimentario Argentino se consume cocido y desecado: no se come crudo.",
+      "Esta ficha reúne lo que publican fuentes oficiales —el CIEFAP, el Ministerio de Agricultura y el Código Alimentario Argentino—: cómo se reconoce, cuándo se recolecta, cómo se limpia, se seca y se conserva.",
     ],
+    aviso:
+      "Importante: no consumas un hongo que no identificaste con certeza. Esta ficha no reemplaza a un especialista. El CIEFAP advierte que no existen reglas para saber si un hongo es comestible: la única manera segura es identificarlo correctamente, y si hay dudas no hay que consumirlo hasta chequear su identidad con un especialista. Hay especies parecidas que son tóxicas.",
+    secciones: SECCIONES_HONGO_DE_PINO,
     datosExtra: [
       { label: "Nombre científico", valor: "Suillus luteus" },
-      { label: "Temporada", valor: "Otoño (también, menos común, primavera)" },
-      { label: "Hábitat", valor: "Bosques de pino, en simbiosis con sus raíces" },
-      { label: "Conservación seco", valor: "Meses o años, en frasco y lugar oscuro" },
-      { label: "Identificación", valor: "Sombrero viscoso castaño-ocre, base amarillenta" },
+      { label: "Otros nombres", valor: "Hongo del pino, boletus (CIEFAP)" },
+      { label: "Temporada", valor: "Otoño, y eventualmente primaveras lluviosas (CIEFAP)" },
+      { label: "Hábitat", valor: "Plantaciones de pino ponderosa y radiata, en simbiosis con sus raíces (CIEFAP)" },
+      { label: "Modo de consumo (CAA)", valor: "Cocidos y desecados" },
     ],
     faq: [
-      { pregunta: "¿Cómo se limpian correctamente los hongos de pino?", respuesta: "Se retira la piel viscosa del sombrero y se limpian el tallo y el himeneo con un cuchillo, en seco, sin lavar con agua." },
-      { pregunta: "¿Cuánto duran los hongos secos?", respuesta: "Si se almacenan en frascos de vidrio con laurel, en un lugar seco y oscuro, pueden conservarse por años sin perder aroma ni sabor." },
-      { pregunta: "¿Cuándo es temporada de hongos de pino en la Patagonia?", respuesta: "La mejor época es el otoño, especialmente después de lluvias suaves; en algunas zonas también se encuentran a inicios de primavera." },
-      { pregunta: "¿Cómo saber si un hongo de pino es comestible?", respuesta: "Debe tener sombrero firme, base amarillenta y sin manchas negras o partes blandas; ante la duda, no se debe consumir." },
-      { pregunta: "¿Qué propiedades nutricionales tiene?", respuesta: "Es bajo en grasas y rico en vitamina D, fibra, antioxidantes y minerales como selenio y zinc." },
-      { pregunta: "¿Dónde exactamente hay que buscarlos en el bosque?", respuesta: "En bosques densos de coníferas, bajo los pinos y entre sus acículas, ya que crecen en simbiosis con estos árboles." },
+      { pregunta: "¿Cómo se consume el hongo de pino según el Código Alimentario Argentino?", respuesta: "El art. 1249 bis del CAA (texto de la Resolución Conjunta 4/2025, Boletín Oficial del 26/03/2025) fija para Suillus luteus el modo de consumo «cocidos y desecados». El CIEFAP indica que debe consumirse luego de secado o, si es fresco, bien cocido." },
+      { pregunta: "¿Cómo se limpian los hongos de pino?", respuesta: "Según el CIEFAP, conviene limpiarlos en el campo con cuchillo y cepillo, usar la menor cantidad de agua posible y retirar la cutícula viscosa del sombrero; a veces también hay que sacar la esponja que tiene restos de hojas o tierra." },
+      { pregunta: "¿Cómo se secan los hongos de pino?", respuesta: "El CIEFAP recomienda cortarlos en fetas de aproximadamente 0,5 cm y ponerlos en una fuente de calor: luz solar, un calefactor, un deshidratador de verduras o una sala de secado." },
+      { pregunta: "¿Cuánto duran los hongos de pino frescos y secos?", respuesta: "Según el CIEFAP, en heladera a 4 °C duran como máximo 7 días. Los secos se conservan por largo tiempo y, según la Ficha 42 del Ministerio de Agricultura, se almacenan durante meses; ninguna de las dos fuentes da un plazo máximo para los secos." },
+      { pregunta: "¿Cuándo es la temporada de hongos de pino en la Patagonia?", respuesta: "Según el CIEFAP, aparecen con mayor frecuencia y abundancia en otoño y eventualmente en primaveras lluviosas." },
+      { pregunta: "¿Con qué hongo se puede confundir el hongo de pino?", respuesta: "El CIEFAP advierte de Tricholoma muricatum, una especie tóxica que desde arriba parece un Suillus pero tiene laminillas blancas en lugar de la esponja amarilla. Ante cualquier duda, hay que consultar con un especialista y no consumirlo." },
+      { pregunta: "¿Dónde crece el hongo de pino?", respuesta: "Es un hongo micorrícico: en la Patagonia fructifica en plantaciones de pino ponderosa y radiata de Río Negro, Chubut y Neuquén, en sitios con mucha materia orgánica y humedad en el suelo (CIEFAP)." },
     ],
     coverImageUrl: "https://outdoorpatagonia.dreamhosters.com/wp-content/uploads/2024/06/patagonia-honos-de-pino-7.jpg",
     relacionados: [
