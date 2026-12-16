@@ -5,6 +5,7 @@ const FICHA_42 = "https://alimentosargentinos.magyp.gob.ar/HomeAlimentos/Nutrici
 const SENASA_BOTULISMO = "https://www.argentina.gob.ar/node/356889"
 const GUIA_BOTULISMO_2016 = "https://www.mendoza.gov.ar/salud/wp-content/uploads/sites/16/2016/01/Guia-Botulismo-Alimentario-2016.pdf"
 const CIEFAP_HONGOS = "https://rionegro.gov.ar/download/archivos/00012533.pdf"
+const MMA_LLAO = "https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2025/03/Cyttaria_hariotii_20RCE_PAC.pdf"
 const RIO_NEGRO_BOTULISMO = "https://rionegro.gov.ar/articulo/57263/recomendaciones-para-prevenir-el-botulismo"
 
 /**
@@ -574,5 +575,116 @@ export const SECCIONES_MORILLAS: GastronomiaSeccion[] = [
     enlaces: [
       { label: "Otro hongo silvestre patagónico: el hongo de pino, cómo se seca y se consume", href: "/gastronomia/hongo-de-pino-recoleccion-secado-usos" },
     ],
+  },
+]
+
+const F_BO = { label: "Boletín Oficial, Resolución Conjunta 4/2025 (arts. 1249 y 1249 bis del CAA)", url: BO_CAA_2025 }
+const F_MMA = { label: "Ministerio del Medio Ambiente de Chile, ficha de antecedentes de Cyttaria hariotii (PDF)", url: MMA_LLAO }
+const F_CIEFAP = { label: "CIEFAP, guía de hongos silvestres comestibles (PDF)", url: CIEFAP_HONGOS }
+const F_F42 = { label: "Ministerio de Agricultura, Ficha 42 «Hongos comestibles» (PDF)", url: FICHA_42 }
+
+export const SECCIONES_LLAO_LLAO: GastronomiaSeccion[] = [
+  {
+    id: "que-es-y-donde-crece",
+    titulo: "Qué es el llao llao y dónde crece",
+    parrafos: [
+      "El llao llao es el hongo Cyttaria hariotii. Según la ficha de antecedentes del Ministerio del Medio Ambiente de Chile, es un parásito que vive solo en los bosques andino-patagónicos de Chile y Argentina: crece sobre ramas y troncos vivos de Nothofagus —entre ellos ñire (Nothofagus antarctica), lenga (N. pumilio) y coihue (N. dombeyi)— y forma en esos árboles tumores notorios. La ficha lo encuentra desde la cordillera de la Costa hasta la precordillera andina, y en Chile desde Colchagua hasta el cabo de Hornos.",
+      "El mismo documento lo describe como la especie de Cyttaria más abundante de los bosques andino-patagónicos, tanto en Argentina como en Chile. Es una ficha del Comité de Clasificación de Especies de Chile y la propuesta que contiene es preliminar: se usa acá solo por sus descripciones.",
+    ],
+    subsecciones: [
+      {
+        titulo: "Nombres",
+        parrafos: [
+          "La ficha chilena registra, además de llao-llao, las variantes llau-llau, llau-llao, laulau, dihueñe del coihue, dihueñe del ñire y auacik. Agrega como sinónimo parcial a Cyttaria darwinii. El Código Alimentario Argentino (CAA) autoriza el género Cyttaria con cuatro especies (C. darwinii, C. harioti, C. hookeri y C. johowii) y no dice cuál corresponde al llao llao.",
+        ],
+      },
+    ],
+    fuentes: [F_MMA, F_BO],
+  },
+  {
+    id: "como-se-reconoce",
+    titulo: "Cómo se reconoce",
+    parrafos: [
+      "El CAA (art. 1249) describe el género Cyttaria como «hongos ascomicetes con fructificaciones del tipo estroma, globosas blancas o amarillentas de carne gelatinosa y firme». Es la descripción de la norma, no una guía de campo.",
+      "La ficha chilena es más detallada para C. hariotii: estromas de 2 a 5,8 cm de diámetro y de 3 a 5 cm de altura, de forma subglobosa a globoso-turbinada, de color amarillento-anaranjado en estado fresco y de consistencia gelatinosa, con los apotecios (las copitas donde se producen las esporas) en la parte superior. Cuando maduran, el olor y el sabor son aromáticos y muy agradables, y recuerdan al durazno o al damasco. Notá que el color varía entre las dos fuentes: el CAA habla de blancas o amarillentas y la ficha, de amarillento-anaranjado.",
+    ],
+    subsecciones: [
+      {
+        titulo: "Antes de comer cualquier hongo silvestre",
+        parrafos: [
+          "Ni el CIEFAP ni la Ficha 42 hablan del llao llao ni del género Cyttaria. Lo que sí advierte el CIEFAP, de manera general, es que no existen reglas para decidir si un hongo es comestible y que la única manera segura es identificarlo correctamente. Si hay dudas, no hay que consumirlo hasta chequear su identidad con un especialista. Esta ficha no suma criterios propios de identificación.",
+        ],
+      },
+    ],
+    fuentes: [F_BO, F_MMA, F_CIEFAP],
+  },
+  {
+    id: "cuando-aparece",
+    titulo: "Cuándo aparece",
+    parrafos: [
+      "La ficha chilena indica que los estromas se producen sobre todo desde el comienzo de la primavera hasta fines de esta (aproximadamente de octubre a diciembre), que maduran en ese período o hasta el inicio del verano, y que a mediados del verano se forman estromas nuevos que quedan pequeños y poco visibles en otoño e invierno. Es una observación personal citada en la ficha y se refiere a Chile.",
+      "Ninguna fuente oficial argentina leída da fechas para la Patagonia argentina, así que acá no se afirma una temporada para este lado de la cordillera.",
+    ],
+    subsecciones: [
+      {
+        titulo: "Permisos y reglas del lugar",
+        parrafos: [
+          "Las fuentes leídas no informan permisos ni restricciones para recolectar llao llao, por eso acá no se afirma nada al respecto. Antes de salir, consultá con la autoridad del lugar donde pensás recolectar.",
+        ],
+      },
+    ],
+    fuentes: [F_MMA],
+  },
+  {
+    id: "como-se-consume",
+    titulo: "Cómo se consume según el Código Alimentario",
+    parrafos: [
+      "En el artículo 1249 bis (texto de la Resolución Conjunta 4/2025, Boletín Oficial del 26/03/2025), las especies de Cyttaria que autoriza el CAA figuran con el modo de consumo «crudo o cocido», el mismo grupo en que aparecen, por ejemplo, Agaricus bisporus y los Tuber. No exige un tiempo de cocción como en el caso de las morillas.",
+      "La norma agrega que, si el producto no se comercializa en las formas de consumo establecidas, el rótulo debe incorporar la forma de uso recomendada. La leyenda de «no consumir más de 100 g» y la prohibición de venta al peso nombran a otros géneros (Agaricus, salvo A. bisporus, Morchella y Cortinarius): Cyttaria no figura entre ellos.",
+    ],
+    subsecciones: [
+      {
+        titulo: "Recomendaciones generales del CIEFAP",
+        parrafos: ["Son indicaciones para hongos silvestres en general; la guía no trata el llao llao:"],
+        lista: [
+          "No consumir hongos sobremaduros o en degradación: la intoxicación con hongos suele deberse al mal estado del producto.",
+          "No comer cantidades muy grandes.",
+          "La primera vez que se prueba una especie, comer una porción pequeña y esperar unas horas para ver si hay alguna reacción adversa.",
+        ],
+      },
+    ],
+    fuentes: [F_BO, F_CIEFAP],
+    enlaces: [
+      { label: "Otro hongo silvestre patagónico: las morillas, cocidas mínimo 10 minutos", href: "/gastronomia/recoleccion-morillas-patagonia-consejos" },
+      { label: "El hongo de pino, cocido y desecado según el CAA", href: "/gastronomia/hongo-de-pino-recoleccion-secado-usos" },
+    ],
+  },
+  {
+    id: "limpieza-y-conservacion",
+    titulo: "Limpieza y conservación: lo que no dicen las fuentes",
+    parrafos: [
+      "Ninguna fuente leída explica cómo limpiar, guardar o cocinar el llao llao en particular. Las dos fuentes oficiales sobre hongos son generales y no mencionan Cyttaria, cuyos estromas el CAA describe como gelatinosos: no se sabe si sus indicaciones sirven para esa textura, por eso no se trasladan como si lo fueran.",
+      "Lo general que dicen: la Ficha 42 aconseja guardar los hongos frescos refrigerados, enteros y sin lavar, y antes de consumirlos limpiarlos con un trapo o un cepillo suave y lavarlos con agua fría sin remojarlos. El CIEFAP recomienda usar la menor cantidad de agua posible, porque los hongos la absorben rápido y se les diluye el sabor.",
+    ],
+    fuentes: [F_F42, F_CIEFAP],
+  },
+  {
+    id: "usos-tradicionales",
+    titulo: "Usos tradicionales y recetas",
+    parrafos: [
+      "Las fuentes oficiales leídas no describen recetas ni usos culinarios o culturales del llao llao, y esta ficha no los inventa. Lo único que consignan es que el aroma y el sabor de los estromas maduros recuerdan al durazno o al damasco, y que antiguamente en Chile se cortaban los árboles para recolectarlo (modificado de Urban 1934 y Oliva 1986, citados por la ficha).",
+      "El tratamiento del lado chileno (el digüeñe y otros usos locales) tampoco se afirma: la única fuente oficial chilena leída es la ficha de antecedentes de C. hariotii, que no trae usos.",
+    ],
+    fuentes: [F_MMA],
+  },
+  {
+    id: "recoleccion-responsable",
+    titulo: "Recolección responsable",
+    parrafos: [
+      "La ficha chilena señala como principal amenaza para la especie la degradación de su hábitat: deforestación, reemplazo del bosque nativo, incendios y tala indiscriminada. Menciona además la sobreexplotación de hongos silvestres comestibles, recolectados sin métodos sustentables y muchas veces sin saber si la especie es comestible (observación personal citada en la ficha).",
+      "Ninguna fuente leída describe un método de recolección sustentable del llao llao, así que esta ficha no propone ninguno. Como pauta general, el CIEFAP aconseja recolectar solo lo que se va a consumir o procesar y dejar en el lugar el material que no se aprovecha.",
+      "En su propuesta preliminar de enero de 2025, el Comité de Clasificación chileno lo clasificó como «preocupación menor», con amplia distribución y falta de amenazas directas, aunque faltan datos de dinámica poblacional. Es una clasificación de Chile y preliminar.",
+    ],
+    fuentes: [F_MMA, F_CIEFAP],
   },
 ]

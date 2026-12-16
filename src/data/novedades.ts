@@ -22,6 +22,10 @@ export const novedades: VersionNovedades[] = [
     cambios: [
       {
         tipo: "mejora",
+        texto: "Ficha del llao llao mucho más completa — qué es, dónde crece, cómo se reconoce, cuándo aparece y que el Código Alimentario Argentino lo autoriza para consumir crudo o cocido, con fuentes oficiales citadas y un aviso claro sobre identificar bien el hongo antes de comerlo",
+      },
+      {
+        tipo: "mejora",
         texto: "Ficha del hongo de pino mucho más completa — cómo se reconoce, cuándo se recolecta, cómo se limpia, se seca y se conserva, y que se consume cocido o desecado, con lo que publican el CIEFAP, el Ministerio de Agricultura y el Código Alimentario Argentino, y un aviso claro sobre identificar bien el hongo antes de comerlo",
       },
     ],

@@ -1,5 +1,5 @@
 import type { Relacionado } from "@/lib/relacionados"
-import { SECCIONES_KUCHEN, SECCIONES_MERMELADA, SECCIONES_ESCABECHE, SECCIONES_HONGO_DE_PINO, SECCIONES_MORILLAS } from "./secciones"
+import { SECCIONES_KUCHEN, SECCIONES_MERMELADA, SECCIONES_ESCABECHE, SECCIONES_HONGO_DE_PINO, SECCIONES_MORILLAS, SECCIONES_LLAO_LLAO } from "./secciones"
 
 export type GastronomiaCategoria = "plato" | "bebida" | "postre" | "condimento" | "conserva" | "ingrediente"
 
@@ -228,29 +228,30 @@ export const GASTRONOMIA_CATALOG: GastronomiaEntry[] = [
     nombre: "Llao llao (hongo)",
     pais: "AR/CL",
     categoria: "ingrediente",
-    metaTitle: "Hongo Llao Llao (Cyttaria hariotii): Qué Es y Si Se Come",
+    metaTitle: "Llao llao (Cyttaria): qué es y cómo se consume según el CAA",
     metaDescription:
-      "El llao llao (Cyttaria hariotii) es un hongo comestible que crece en coihue, lenga y ñire, en esferas blancas de 2 a 5 cm. Dónde verlo y cómo se cocina.",
+      "El llao llao (Cyttaria hariotii) crece sobre Nothofagus en los bosques andino-patagónicos. Qué dicen las fuentes oficiales y el Código Alimentario: crudo o cocido.",
     descripcion: [
-      "El llao llao, cuyo nombre científico es Cyttaria hariotii, es un hongo que parasita los troncos y ramas de árboles del género Nothofagus —coihue, lenga, ñire— muy comunes en los bosques patagónicos de ambos lados de la cordillera. Al parasitarlos genera tumores globosos llamados \"nudos\" que obstruyen los conductos de savia, a través de los cuales el hongo se expande. Se presenta en racimos esféricos blanco-amarillentos de entre 2 y 5 centímetros, y cuando fructifica produce esferas comestibles conocidas como llao llao.",
-      "El nombre viene del mapudungún, la lengua mapuche, donde \"llao llao\" significa \"dulce dulce\", en referencia al sabor de las esferas comestibles que las comunidades indígenas recolectaban tradicionalmente como alimento. También se lo conoce como llaullao o pan de indio. Su relación con el árbol huésped es en gran medida simbiótica: le provoca deformaciones en la corteza pero no pone en peligro su vida.",
-      "Crece principalmente en los bosques andino-patagónicos del sur de Argentina y Chile; el Parque Nacional Nahuel Huapi y el área del Cerro Llao Llao son puntos de referencia para observarlo en su hábitat. Es comestible y se ha incorporado a la cocina regional en preparaciones como salteados con aceite de oliva y hierbas, guisos con verduras y legumbres, o ensaladas con hojas verdes y frutos secos.",
-      "Su recolección se realiza de forma regulada para evitar la sobreexplotación, ya que su presencia se considera un indicador de la salud del bosque en el que crece.",
+      "El llao llao es el hongo Cyttaria hariotii, un parásito que crece sobre ñire, lenga y coihue (Nothofagus) en los bosques andino-patagónicos de Argentina y Chile. El Código Alimentario Argentino (CAA) autoriza el género Cyttaria como hongo silvestre comestible, para consumir crudo o cocido.",
+      "Esta ficha reúne lo que publican fuentes oficiales —el CAA, el Ministerio del Medio Ambiente de Chile, el CIEFAP y el Ministerio de Agricultura—. Lo que ninguna de ellas informa sobre el llao llao (temporada en Argentina, recetas, permisos de recolección) no se afirma acá.",
     ],
+    aviso:
+      "Importante: no consumas un hongo que no identificaste con certeza. Esta ficha no reemplaza a un especialista. El CIEFAP advierte que no existen reglas para saber si un hongo es comestible: la única manera segura es identificarlo correctamente, y si hay dudas no hay que consumirlo hasta chequear su identidad con un especialista.",
+    secciones: SECCIONES_LLAO_LLAO,
     datosExtra: [
-      { label: "Nombre científico", valor: "Cyttaria hariotii" },
-      { label: "Otros nombres", valor: "Llaullao, pan de indio" },
-      { label: "Árboles huésped", valor: "Coihue, lenga, ñire (Nothofagus)" },
-      { label: "Tamaño", valor: "2 a 5 cm de diámetro" },
-      { label: "Dónde observarlo", valor: "Parque Nacional Nahuel Huapi, Cerro Llao Llao" },
+      { label: "Nombre científico", valor: "Cyttaria hariotii (Ministerio del Medio Ambiente de Chile)" },
+      { label: "Otros nombres", valor: "Llau-llau, llau-llao, laulau, dihueñe del coihue, dihueñe del ñire (Ministerio del Medio Ambiente de Chile)" },
+      { label: "Árboles huésped", valor: "Nothofagus: ñire, lenga, coihue, entre otros (Ministerio del Medio Ambiente de Chile)" },
+      { label: "Tamaño", valor: "Estromas de 2 a 5,8 cm de diámetro (Ministerio del Medio Ambiente de Chile)" },
+      { label: "Modo de consumo (CAA)", valor: "Crudo o cocido" },
     ],
     faq: [
-      { pregunta: "¿Qué es exactamente el hongo llao llao y dónde se encuentra?", respuesta: "Es un hongo parásito (Cyttaria hariotii) que crece en troncos y ramas de árboles Nothofagus —coihue, lenga, ñire— en bosques patagónicos de Argentina y Chile, donde forma \"nudos\" que se expanden por los conductos de savia del árbol." },
-      { pregunta: "¿Por qué es importante para la biodiversidad de la Patagonia?", respuesta: "Su presencia y preservación son un indicador de la salud de los bosques y las redes ecológicas que dependen de ellos." },
-      { pregunta: "¿Qué otros nombres recibe?", respuesta: "Llaullao o pan de indio, nombres usados históricamente por comunidades locales y recolectores." },
-      { pregunta: "¿Cómo se usa en la gastronomía patagónica?", respuesta: "Se prepara salteado con aceite de oliva y hierbas, en guisos con verduras y legumbres, o crudo en ensaladas con frutos secos." },
-      { pregunta: "¿Qué rol cumple en el turismo de la región?", respuesta: "Atrae a turistas y científicos interesados en la biodiversidad patagónica, y forma parte de circuitos de turismo de naturaleza en torno al Nahuel Huapi." },
-      { pregunta: "¿Daña a los árboles donde crece?", respuesta: "Genera tumores globosos que alteran la corteza y los conductos de savia, pero en general no pone en peligro la vida del árbol." },
+      { pregunta: "¿Qué es el hongo llao llao y dónde crece?", respuesta: "Es Cyttaria hariotii, un parásito de los bosques andino-patagónicos de Chile y Argentina que crece sobre ramas y troncos vivos de Nothofagus (entre ellos ñire, lenga y coihue) y forma tumores en esos árboles, según el Ministerio del Medio Ambiente de Chile." },
+      { pregunta: "¿Se puede comer el llao llao?", respuesta: "Sí: el Código Alimentario Argentino autoriza el género Cyttaria como hongo silvestre comestible, y su artículo 1249 bis lo incluye en el modo de consumo «crudo o cocido». Solo si se identificó con certeza: ante la duda, no se consume." },
+      { pregunta: "¿Cómo se reconoce?", respuesta: "El CAA lo describe como estromas globosos, blancos o amarillentos, de carne gelatinosa y firme. La ficha chilena agrega estromas de 2 a 5,8 cm de diámetro, amarillento-anaranjados cuando están frescos. Ninguna fuente oficial leída trae una guía de campo: si hay dudas, consultá a un especialista." },
+      { pregunta: "¿Cuándo aparece?", respuesta: "La ficha chilena indica que los estromas se producen sobre todo de octubre a diciembre aproximadamente. Es una observación referida a Chile: no hay una fuente oficial argentina leída que dé fechas para la Patagonia argentina." },
+      { pregunta: "¿Qué otros nombres recibe?", respuesta: "La ficha del Ministerio del Medio Ambiente de Chile registra llau-llau, llau-llao, laulau, dihueñe del coihue, dihueñe del ñire y auacik." },
+      { pregunta: "¿Hace falta algún permiso para recolectarlo?", respuesta: "Las fuentes oficiales leídas no informan permisos ni restricciones. Consultá con la autoridad del lugar donde pensás recolectar." },
     ],
     coverImageUrl: "https://outdoorpatagonia.dreamhosters.com/wp-content/uploads/2024/10/hongo-llao-llao.jpeg",
     relacionados: [
