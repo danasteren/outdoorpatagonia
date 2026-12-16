@@ -1,5 +1,5 @@
 import type { Relacionado } from "@/lib/relacionados"
-import { SECCIONES_KUCHEN, SECCIONES_MERMELADA, SECCIONES_ESCABECHE, SECCIONES_HONGO_DE_PINO } from "./secciones"
+import { SECCIONES_KUCHEN, SECCIONES_MERMELADA, SECCIONES_ESCABECHE, SECCIONES_HONGO_DE_PINO, SECCIONES_MORILLAS } from "./secciones"
 
 export type GastronomiaCategoria = "plato" | "bebida" | "postre" | "condimento" | "conserva" | "ingrediente"
 
@@ -295,29 +295,32 @@ export const GASTRONOMIA_CATALOG: GastronomiaEntry[] = [
     nombre: "Morillas",
     pais: "AR/CL",
     categoria: "ingrediente",
-    metaTitle: "Morillas (Morchella) en Patagonia: Dónde y Cuándo Buscarlas",
+    metaTitle: "Morillas (Morchella) en Patagonia: Dónde Crecen y Cómo Comerlas",
     metaDescription:
-      "Las morillas (Morchella) brotan en bosques de ciprés de la Patagonia Andina de mediados de septiembre a fines de octubre. Dónde buscarlas y cómo recolectarlas.",
+      "Morillas (Morchella) en la Patagonia: dónde crecen, cómo se consumen según el Código Alimentario Argentino (cocidas, mínimo 10 minutos) y cómo se limpian y conservan.",
     descripcion: [
-      "Las morillas (género Morchella) son hongos silvestres que en la Patagonia Andina crecen sobre todo en bosques de ciprés (Austrocedrus chilensis), emergiendo tras el calentamiento del suelo en primavera. En el hemisferio sur su temporada es corta, de mediados de septiembre a fines de octubre; en el hemisferio norte, de fines de marzo a principios de mayo.",
-      "Se distinguen por un sabor terroso y una textura carnosa muy distinta a la de otros hongos más viscosos, lo que las vuelve muy codiciadas en la gastronomía. Su recolección manual en zonas libres de contaminación y la dificultad para encontrarlas explican que sean uno de los hongos silvestres más caros del mercado.",
-      "Para buscarlas conviene identificar zonas de ciprés, salir a principios de primavera apenas se calienta el suelo, prestar atención a áreas recién quemadas o con suelos ricos en nutrientes, evitar la recolección excesiva y usar herramientas limpias al cortarlas. Una vez recolectadas, se limpian suavemente si hace falta (en general no se lavan con agua), se airean sobre una superficie limpia y, ya secas, se conservan en frascos de vidrio con hojas de laurel, en un lugar fresco y oscuro.",
-      "En la cocina patagónica se usan en tagliatelle con crema, en sopas cremosas con caldo de verduras, o como relleno de ravioles con mozzarella, siempre con salsas suaves que no opaquen su sabor delicado.",
+      "Las morillas (género Morchella) son hongos silvestres comestibles que, según un estudio de investigadores del CIEFAP y del CONICET, se asocian en la Patagonia argentina a bosques nativos de ciprés de la cordillera (Austrocedrus chilensis) y de ñire (Nothofagus antarctica), y también a coníferas exóticas. El Código Alimentario Argentino (CAA) fija que se consumen cocidas, mínimo 10 minutos.",
+      "Esta ficha reúne lo que publican fuentes oficiales —el CAA, el CIEFAP y el Ministerio de Agricultura—: cómo se consumen, cómo se limpian y cómo se conservan. Lo que ninguna de esas fuentes informa sobre las morillas (fechas de temporada, precios, técnicas para encontrarlas) no se afirma acá.",
     ],
+    aviso:
+      "Importante: no consumas un hongo que no identificaste con certeza. Esta ficha no reemplaza a un especialista. El CIEFAP advierte que no existen reglas para saber si un hongo es comestible, que hay géneros con especies comestibles y venenosas, y que la única manera segura es identificarlo correctamente: si hay dudas, no hay que consumirlo hasta chequear su identidad con un especialista.",
+    secciones: SECCIONES_MORILLAS,
     datosExtra: [
       { label: "Género", valor: "Morchella" },
-      { label: "Hábitat", valor: "Bosques de ciprés (Austrocedrus chilensis)" },
-      { label: "Temporada (hemisferio sur)", valor: "Mediados de septiembre a fines de octubre" },
-      { label: "Temporada (hemisferio norte)", valor: "Fines de marzo a principios de mayo" },
-      { label: "Precio", valor: "Elevado, por su recolección manual y escasez" },
+      { label: "Hábitat en la Patagonia", valor: "Bosques nativos de ciprés de la cordillera y de ñire, y coníferas exóticas (Pildain et al., 2014, CONICET)" },
+      { label: "Modo de consumo (CAA)", valor: "Cocidos mínimo 10 minutos" },
+      { label: "Cantidad (CAA)", valor: "Rótulo: «Se recomienda no consumir más de 100 g o su equivalente en seco, puede causar intolerancias»" },
+      { label: "Venta (CAA)", valor: "Prohibida la venta al detalle o al peso" },
     ],
     faq: [
-      { pregunta: "¿En qué época del año se recolectan morillas en la Patagonia?", respuesta: "La temporada es corta: de mediados de septiembre a fines de octubre en el hemisferio sur, y de fines de marzo a principios de mayo en el hemisferio norte." },
-      { pregunta: "¿Dónde crecen las morillas en la Patagonia?", respuesta: "Especialmente en bosques de ciprés de la cordillera (Austrocedrus chilensis) de la Patagonia Andina." },
-      { pregunta: "¿Qué condiciones del suelo necesitan para aparecer?", respuesta: "Emergen cuando el suelo se calienta después del invierno, con buena exposición solar dentro del bosque." },
-      { pregunta: "¿A qué género científico pertenecen?", respuesta: "Al género Morchella." },
-      { pregunta: "¿Por qué son tan valoradas en la gastronomía?", respuesta: "Por su sabor terroso distintivo y su textura carnosa, además de la dificultad de su recolección manual." },
-      { pregunta: "¿Cuál es la mejor técnica para recolectarlas sin dañar el ecosistema?", respuesta: "Cortar con herramientas limpias, no recolectar en exceso y ser respetuoso con el bosque de ciprés donde crecen." },
+      { pregunta: "¿Cómo se consumen las morillas según el Código Alimentario Argentino?", respuesta: "El art. 1249 bis del CAA (texto de la Resolución Conjunta 4/2025, Boletín Oficial del 26/03/2025) fija para Morchella conica, M. elata, M. esculenta, M. intermedia y M. hortensis el modo de consumo «cocidos mínimo 10 minutos»." },
+      { pregunta: "¿Se pueden comer crudas las morillas?", respuesta: "El CAA no las contempla para consumo en crudo: el modo de consumo que fija es «cocidos mínimo 10 minutos»." },
+      { pregunta: "¿Dónde crecen las morillas en la Patagonia?", respuesta: "Según un estudio de investigadores del CIEFAP y del CONICET (Pildain, Visnovsky y Barroetaveña, 2014), en la Patagonia argentina se asocian a bosques nativos de ciprés de la cordillera (Austrocedrus chilensis) y de ñire (Nothofagus antarctica), y a varias coníferas exóticas; un linaje se recolectó en bosques nativos quemados." },
+      { pregunta: "¿En qué época se recolectan las morillas en la Patagonia?", respuesta: "Las fuentes oficiales consultadas (CAA, CIEFAP, Ministerio de Agricultura) no informan fechas de fructificación de las morillas, por eso esta ficha no las indica." },
+      { pregunta: "¿Cuánta morilla se recomienda consumir?", respuesta: "El CAA exige que los productos con Morchella lleven en el rótulo la leyenda «Se recomienda no consumir más de 100 g o su equivalente en seco, puede causar intolerancias»." },
+      { pregunta: "¿Se pueden comprar morillas al peso?", respuesta: "No: el CAA prohíbe la venta al detalle o al peso de Morchella." },
+      { pregunta: "¿Cómo se limpian las morillas?", respuesta: "Las fuentes oficiales dan indicaciones generales para hongos. El CIEFAP recomienda limpiarlos en el campo con cuchillo y cepillo y usar la menor cantidad de agua posible; la Ficha 42 del Ministerio de Agricultura, limpiarlos con un trapo o cepillo suave, lavarlos con agua fría sin remojarlos y no pelarlos." },
+      { pregunta: "¿Qué hago si no estoy seguro de que sea una morilla?", respuesta: "No consumirla. Según el CIEFAP, si hay dudas sobre la identidad de un hongo no hay que consumirlo hasta chequearla con un especialista, porque identificar el género no garantiza que sea comestible." },
     ],
     coverImageUrl: "https://outdoorpatagonia.dreamhosters.com/wp-content/uploads/2024/06/hongo-morilla.jpg",
     relacionados: [

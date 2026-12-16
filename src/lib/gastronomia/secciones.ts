@@ -426,3 +426,153 @@ export const SECCIONES_HONGO_DE_PINO: GastronomiaSeccion[] = [
     enlaces: [{ label: "Ver la ficha de los hongos de pino en escabeche", href: "/gastronomia/hongos-de-pino-en-escabeche" }],
   },
 ]
+
+const CONICET_MORCHELLA = "https://ri.conicet.gov.ar/handle/11336/38473"
+
+// Morillas (Morchella). Fuentes: CAA arts. 1249 y 1249 bis (Resolución Conjunta 4/2025, leídos completos en el
+// Boletín Oficial el 2026-12-16), guía de hongos del CIEFAP y Ficha 42 (leídas completas el 2026-12-16; NINGUNA
+// de las dos menciona Morchella: sus indicaciones son generales y así se atribuyen) y el resumen de Pildain,
+// Visnovsky y Barroetaveña (2014) en CONICET Digital, solo para hábitat. Sin fecha de temporada, sin precios,
+// sin técnicas de búsqueda y sin parecidos tóxicos: ninguna fuente oficial leída los informa.
+export const SECCIONES_MORILLAS: GastronomiaSeccion[] = [
+  {
+    id: "que-son-y-donde-crecen",
+    titulo: "Qué son las morillas y dónde crecen en la Patagonia",
+    parrafos: [
+      "Las morillas son los hongos del género Morchella. El Código Alimentario Argentino (CAA) las incluye entre los hongos silvestres comestibles autorizados y, en el artículo 1249, aclara que todas las especies del género son comestibles.",
+      "Un estudio de investigadores del CIEFAP y del CONICET (Pildain, Visnovsky y Barroetaveña, 2014, publicado en Fungal Biology) las describe como el principal producto no maderero comestible de los bosques nativos patagónicos de la Argentina. Según su resumen, en la Patagonia argentina las morillas se asocian a bosques nativos de ciprés de la cordillera (Austrocedrus chilensis) y de ñire (Nothofagus antarctica), y también a varias coníferas exóticas introducidas desde el oeste de América del Norte.",
+      "El mismo trabajo identificó tres linajes de morillas en la región. Uno de ellos, que parece adaptado al fuego, se recolectó en bosques nativos quemados, compuestos sobre todo por ciprés y ñire, y también en bosques con pino oregón (Pseudotsuga menziesii).",
+    ],
+    fuentes: [
+      { label: "Boletín Oficial, Resolución Conjunta 4/2025 (arts. 1249 y 1249 bis del CAA)", url: BO_CAA_2025 },
+      { label: "Pildain, Visnovsky y Barroetaveña (2014), resumen en CONICET Digital", url: CONICET_MORCHELLA },
+    ],
+  },
+  {
+    id: "como-se-reconocen",
+    titulo: "Cómo se reconocen: la descripción del Código Alimentario",
+    parrafos: [
+      "El CAA (art. 1249) describe el género Morchella como «hongos estipitados, cónicos, con crestas longitudinales que convergen hacia el ápice y trabéculas transversales, pie cilíndrico, blanquecino a leonado». Es la descripción de la norma, no una guía de campo.",
+      "Las fuentes oficiales leídas no traen una ficha de identificación de las morillas, y esta ficha no suma criterios propios ni compara con hongos parecidos. Lo que sí advierte el CIEFAP en su guía de hongos silvestres comestibles es que no existen reglas para decidir si un hongo es comestible y que hay géneros con especies comestibles y venenosas: identificar el género no garantiza que sea comestible. Si surgen dudas, no hay que consumir el ejemplar hasta chequear su identidad con un especialista.",
+    ],
+    fuentes: [
+      { label: "Boletín Oficial, Resolución Conjunta 4/2025 (arts. 1249 y 1249 bis del CAA)", url: BO_CAA_2025 },
+      { label: "CIEFAP, guía de hongos silvestres comestibles (PDF)", url: CIEFAP_HONGOS },
+    ],
+  },
+  {
+    id: "cuando-se-recolectan",
+    titulo: "Cuándo y cómo se recolectan",
+    parrafos: [
+      "Ninguna de las fuentes oficiales leídas para esta ficha informa en qué fechas fructifican las morillas en la Patagonia, así que acá no se indica una temporada. La guía del CIEFAP, que no trata las morillas, dice en general que los hongos aparecen de manera errática pero siempre asociados a mayor humedad del sustrato.",
+      "Para recolectar hongos, esa guía recomienda llevar un cesto o contenedor rígido y un cuchillo de acero inoxidable bien afilado, que permite cortar rápido y evitar tironeos. No aconseja las bolsas plásticas: los hongos necesitan respirar y las bolsas condensan humedad y aceleran la putrefacción.",
+    ],
+    lista: [
+      "Evitar el material sobremaduro, al que le falta turgencia y perdió su coloración característica.",
+      "Evitar también el material muy inmaduro: si se espera, la cosecha puede ser más voluminosa y provechosa.",
+      "Recolectar solo lo que se va a consumir o procesar. El CIEFAP aclara que es mejor dejar en el lugar el material que no se va a aprovechar, porque representa nuevos propágulos de la especie para los años siguientes.",
+      "Verificar en todo momento que se está recolectando una especie comestible.",
+    ],
+    subsecciones: [
+      {
+        titulo: "Permisos y reglas del lugar",
+        parrafos: [
+          "Las fuentes oficiales leídas para esta ficha no informan permisos ni restricciones para recolectar hongos, por eso acá no se afirma nada al respecto. Antes de salir, consultá con la autoridad del lugar donde pensás recolectar.",
+        ],
+      },
+    ],
+    fuentes: [{ label: "CIEFAP, guía de hongos silvestres comestibles (PDF)", url: CIEFAP_HONGOS }],
+  },
+  {
+    id: "como-se-consumen",
+    titulo: "Cómo se consumen con seguridad: cocidas, mínimo 10 minutos",
+    parrafos: [
+      "El CAA fija el modo de consumo de las morillas en el artículo 1249 bis (texto de la Resolución Conjunta 4/2025, Boletín Oficial del 26/03/2025): para Morchella conica, M. elata, M. esculenta, M. intermedia y M. hortensis, «cocidos mínimo 10 minutos». No figuran para consumo en crudo.",
+      "El texto no aclara qué modo corresponde a las especies del género que no están en esa lista (el artículo 1249 dice que todas son comestibles, y el estudio del CONICET identificó en la Patagonia linajes que no coinciden con esos nombres). Por eso esta ficha no propone otro tratamiento que el que fija la norma: cocidas, mínimo 10 minutos.",
+    ],
+    subsecciones: [
+      {
+        titulo: "Lo que exige el CAA para los productos con morillas",
+        lista: [
+          "El rótulo tiene que consignar la forma de cocción.",
+          "El rótulo tiene que llevar, con letras de buen tamaño, realce y visibilidad, la leyenda «Se recomienda no consumir más de 100 g o su equivalente en seco, puede causar intolerancias» (la misma exigencia rige para Agaricus, salvo Agaricus bisporus, y para Cortinarius).",
+          "Queda prohibida la venta al detalle o al peso de Morchella.",
+        ],
+      },
+      {
+        titulo: "Recomendaciones del CIEFAP al comer hongos silvestres",
+        parrafos: ["Son indicaciones generales de la guía, que no trata las morillas en particular:"],
+        lista: [
+          "No consumir hongos sobremaduros o en degradación: la intoxicación con hongos suele deberse al mal estado del producto.",
+          "No comer cantidades muy grandes.",
+          "La primera vez que se prueba una especie, comer una porción pequeña y esperar unas horas para ver si hay alguna reacción adversa.",
+          "No mezclar varios hongos en una preparación si no se consumieron antes por separado.",
+        ],
+      },
+    ],
+    fuentes: [
+      { label: "Boletín Oficial, Resolución Conjunta 4/2025 (arts. 1249 y 1249 bis del CAA)", url: BO_CAA_2025 },
+      { label: "CIEFAP, guía de hongos silvestres comestibles (PDF)", url: CIEFAP_HONGOS },
+    ],
+  },
+  {
+    id: "limpieza",
+    titulo: "Limpieza",
+    parrafos: [
+      "Las dos fuentes oficiales dan indicaciones generales para hongos, no específicas de las morillas, y no coinciden del todo. El CIEFAP recomienda limpiarlos en el campo, apenas se cosechan, con un cuchillo y un cepillo, y retirar los gusanos y larvas que se vean. Aconseja usar la menor cantidad de agua posible: los hongos la absorben rápido, se les diluye el sabor y quedan glutinosos al cocinarlos. Si tienen mucha tierra y no sirve otro método, prefiere lavarlos rápido antes que dejarlos sucios.",
+      "La Ficha 42 del Ministerio de Agricultura indica limpiarlos con un trapo o un cepillo suave, lavarlos muy bien con agua fría antes de consumirlos y no remojarlos, para que no absorban agua y se diluya el sabor. Agrega que nunca se deben pelar.",
+    ],
+    fuentes: [
+      { label: "CIEFAP, guía de hongos silvestres comestibles (PDF)", url: CIEFAP_HONGOS },
+      { label: "Ministerio de Agricultura, Ficha 42 «Hongos comestibles» (PDF)", url: FICHA_42 },
+    ],
+  },
+  {
+    id: "secado",
+    titulo: "Secado y rehidratado",
+    parrafos: [
+      "Según el CIEFAP, el deshidratado es la manera más fácil y satisfactoria de preservar los hongos. Se cortan en fetas de aproximadamente 0,5 cm de espesor, según el tamaño, y se colocan en una fuente de calor: luz solar, el aire caliente de sectores altos de una casa, un calefactor, un deshidratador de verduras o una sala de secado, según los volúmenes que se procesen. Es un método general: la guía no lo describe para las morillas.",
+      "Para rehidratarlos, la guía indica colocarlos en agua tibia durante 30 minutos o, si hay apuro, sumergirlos en agua a ebullición y cocinarlos a fuego lento durante 10 minutos. El líquido de rehidratación puede guardarse para sopas y salsas. Para las morillas, el CAA fija «cocidos mínimo 10 minutos» sin distinguir entre frescas y secas: por eso esta ficha no propone comer una morilla rehidratada sin esa cocción.",
+    ],
+    fuentes: [
+      { label: "CIEFAP, guía de hongos silvestres comestibles (PDF)", url: CIEFAP_HONGOS },
+      { label: "Boletín Oficial, Resolución Conjunta 4/2025 (arts. 1249 y 1249 bis del CAA)", url: BO_CAA_2025 },
+    ],
+  },
+  {
+    id: "conservacion",
+    titulo: "Conservación: frescas, congeladas y secas",
+    parrafos: [
+      "Estas indicaciones también son generales para hongos. Las dos fuentes difieren en el envase de los frescos, así que se atribuyen por separado.",
+    ],
+    lista: [
+      "Frescas, según el CIEFAP: en heladera a 4 °C duran, como máximo, 7 días según la especie, con pérdida rápida de sabor y aroma. Recomienda un recipiente que evite el compactamiento, como una bandeja cubierta con film, y evitar frascos o envases herméticos, que provocan condensación. ",
+      "Frescas, según la Ficha 42: refrigeradas, enteras y sin lavar, en bolsas de papel madera dentro de la heladera.",
+      "Congeladas: el CIEFAP las da como una opción por aproximadamente un año, con ablandamiento de la textura. Indica escaldarlas antes (trozos de 3 a 4 cm, 2 o 3 minutos en agua hirviendo con sal) y llevarlas al freezer a -18 °C. La Ficha 42 indica lavarlas y cocinarlas antes, y las da por varios meses.",
+      "Secas: la Ficha 42 señala que los hongos secos se usan tradicionalmente porque permiten almacenarlos durante meses y que pueden guardarse en el freezer por más tiempo. Ninguna fuente da un plazo máximo.",
+      "Conservas: el CIEFAP aclara que deben prepararse de manera segura, con estrictos procedimientos y proporciones. Los riesgos que advierten los organismos oficiales están en la ficha del escabeche.",
+    ],
+    fuentes: [
+      { label: "CIEFAP, guía de hongos silvestres comestibles (PDF)", url: CIEFAP_HONGOS },
+      { label: "Ministerio de Agricultura, Ficha 42 «Hongos comestibles» (PDF)", url: FICHA_42 },
+    ],
+    enlaces: [
+      { label: "Hongos de pino en escabeche: forma de consumo según el CAA y riesgos de la conserva casera", href: "/gastronomia/hongos-de-pino-en-escabeche" },
+    ],
+  },
+  {
+    id: "usos",
+    titulo: "Usos en la cocina",
+    parrafos: [
+      "Las fuentes oficiales leídas no incluyen recetas de morillas, así que acá solo van las técnicas generales para cocinar hongos que publican. La Ficha 42 sugiere unas gotas de limón antes de la cocción para que no se oscurezcan y no dejar evaporar por completo los líquidos que sueltan, porque ahí están los aromas. El CIEFAP recomienda no prepararlos al vapor ni en olla a presión, y no ahogarlos en especias, manteca, sal, ajo o aceite de oliva.",
+      "Cualquier receta con morillas tiene que respetar la cocción mínima de 10 minutos que fija el CAA: la Ficha 42 es general y no da tiempos para esta especie.",
+    ],
+    fuentes: [
+      { label: "Ministerio de Agricultura, Ficha 42 «Hongos comestibles» (PDF)", url: FICHA_42 },
+      { label: "CIEFAP, guía de hongos silvestres comestibles (PDF)", url: CIEFAP_HONGOS },
+    ],
+    enlaces: [
+      { label: "Otro hongo silvestre patagónico: el hongo de pino, cómo se seca y se consume", href: "/gastronomia/hongo-de-pino-recoleccion-secado-usos" },
+    ],
+  },
+]

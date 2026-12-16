@@ -15,10 +15,21 @@ export interface VersionNovedades {
 
 export const novedades: VersionNovedades[] = [
   {
+    numero: "1.9",
+    fecha: "Diciembre 2026",
+    titulo: "Hongo de pino, con fuentes oficiales",
+    esUltima: true,
+    cambios: [
+      {
+        tipo: "mejora",
+        texto: "Ficha del hongo de pino mucho más completa — cómo se reconoce, cuándo se recolecta, cómo se limpia, se seca y se conserva, y que se consume cocido o desecado, con lo que publican el CIEFAP, el Ministerio de Agricultura y el Código Alimentario Argentino, y un aviso claro sobre identificar bien el hongo antes de comerlo",
+      },
+    ],
+  },
+  {
     numero: "1.8",
     fecha: "Noviembre 2026",
     titulo: "Nuevas guías: Esquel y El Bolsón, y Puerto Williams",
-    esUltima: true,
     cambios: [
       {
         tipo: "mejora",
