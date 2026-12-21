@@ -75,8 +75,8 @@ export async function generateMetadata({
     : `${entry.nombre} (${entry.region}): ${estilosStr}${vias > 0 ? `, ${vias}+ vías` : ""}. Grados ${entry.gradosMin}–${entry.gradosMax}${entry.altitud !== null ? `, ${entry.altitud} msnm` : ""}. Cómo llegar, permisos y condiciones en vivo.`
 
   return {
-    title,
-    description,
+    title: entry.metaTitle ?? title,
+    description: entry.metaDescription ?? description,
     alternates: {
       canonical: `https://outdoorpatagonia.com/escalada/${sector}`,
     },

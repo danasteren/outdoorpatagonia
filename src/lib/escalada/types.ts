@@ -50,6 +50,9 @@ export type Fuente = {
 
 export type Sector = {
   slug: string
+  /** Override opcional del title/description del metadata (si falta, se arma con la plantilla de la página). */
+  metaTitle?: string
+  metaDescription?: string
   nombre: string
   pais: "AR" | "CL"
   region: string

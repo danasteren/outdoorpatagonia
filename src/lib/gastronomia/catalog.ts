@@ -72,9 +72,9 @@ export const GASTRONOMIA_CATALOG: GastronomiaEntry[] = [
   {
     slug: "cordero-patagonico",
     nombre: "Cordero patagónico",
-    metaTitle: "Cordero Patagónico al Asador: Qué Es, Origen y Cómo Se Hace",
+    metaTitle: "Cordero Patagónico: Qué Es, Razas y Cómo Se Hace al Asador",
     metaDescription:
-      "Cordero patagónico: ovino joven criado a pastoreo en Chubut, Santa Cruz, Río Negro y Tierra del Fuego. Razas, qué lo distingue y cómo se asa en cruz 3 a 5 horas.",
+      "Cordero patagónico: ovino joven criado a pastoreo en Chubut, Santa Cruz, Río Negro y Tierra del Fuego. Razas, origen y cómo se asa en cruz de 3 a 5 horas.",
     pais: "AR",
     categoria: "plato",
     descripcion: [
