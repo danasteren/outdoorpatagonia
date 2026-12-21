@@ -3,6 +3,9 @@ import type { Sector } from "../types"
 export const cerroTorre: Sector = {
   slug: "cerro-torre",
   nombre: "Cerro Torre",
+  metaTitle: "Cerro Torre (3.102 m): Escalada y Acceso desde El Chaltén",
+  metaDescription:
+    "Cerro Torre (3.102 m), El Chaltén: Compressor Route, viento de más de 150 km/h, acceso por el Lago Torre y registro en PNGL. Temporada de noviembre a febrero.",
   pais: "AR",
   region: "El Chaltén, Santa Cruz",
   lat: -49.2936,
