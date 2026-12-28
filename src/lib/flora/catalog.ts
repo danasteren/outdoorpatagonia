@@ -76,6 +76,9 @@ export const FLORA_CATALOG: FloraEntry[] = [
     commonNameEn: "Patagonian cypress",
     category: "arbol",
     genero: "m",
+    metaTitle: "Alerce (Fitzroya cupressoides): El Árbol de la Patagonia",
+    metaDescription:
+      "Alerce (Fitzroya cupressoides), árbol en peligro de la Patagonia: dónde verlo en el Parque Nacional Los Alerces, con mapa y observaciones recientes por mes.",
     parquesRelacionados: [
       { nombre: "Los Alerces", slug: "los-alerces" },
     ],
